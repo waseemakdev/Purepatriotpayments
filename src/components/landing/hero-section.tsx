@@ -37,11 +37,11 @@ export default function HeroSection() {
         <div className="relative h-80 md:h-[400px] w-full">
             <Image
               src="https://placehold.co/600x400"
-              alt="American flag with text 'Built for Merchants, Trusted by America'"
+              alt="American flag"
               layout="fill"
               objectFit="cover"
               className="rounded-xl shadow-2xl"
-              data-ai-hint="american flag finance"
+              data-ai-hint="american flag"
             />
              <div className="absolute inset-0 bg-black/60 flex items-center justify-center rounded-xl">
                 <div className="text-center text-white p-4">
