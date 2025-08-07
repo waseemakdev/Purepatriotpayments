@@ -1,3 +1,25 @@
+import Header from '@/components/landing/header';
+import HeroSection from '@/components/landing/hero-section';
+import StatisticsSection from '@/components/landing/statistics-section';
+import ProcessSection from '@/components/landing/process-section';
+import StorySection from '@/components/landing/story-section';
+import ComparisonSection from '@/components/landing/comparison-section';
+import ValuePropositionsSection from '@/components/landing/value-propositions-section';
+import Footer from '@/components/landing/footer';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Header />
+      <main className="flex-1">
+        <HeroSection />
+        <StatisticsSection />
+        <ProcessSection />
+        <StorySection />
+        <ValuePropositionsSection />
+        <ComparisonSection />
+      </main>
+      <Footer />
+    </div>
+  );
 }
