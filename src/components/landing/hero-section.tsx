@@ -46,7 +46,7 @@ export default function HeroSection() {
             </div>
         </div>
         <div className="text-center mt-16">
-            <p className="text-xl md:text-2xl text-muted-foreground">
+            <p className="text-xl md:text-2xl font-bold text-muted-foreground">
                 Shield U.S. merchants from hidden profit killers.
             </p>
         </div>
