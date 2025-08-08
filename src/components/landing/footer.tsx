@@ -77,13 +77,6 @@ export default function Footer() {
           <p className="text-sm text-primary-foreground/70">
             &copy; {new Date().getFullYear()} Pure Patriot Payments, Inc. All rights reserved.
           </p>
-           <div className="flex items-center gap-4 mt-4 sm:mt-0">
-                {footerLinks.map((link) => (
-                    <a key={link.name} href={link.href} className="text-sm text-primary-foreground/70 hover:text-primary-foreground">
-                        {link.name}
-                    </a>
-                ))}
-            </div>
         </div>
       </div>
     </footer>
