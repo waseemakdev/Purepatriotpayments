@@ -7,7 +7,8 @@ import {
   Sheet,
   SheetContent,
   SheetTrigger,
-} from "@/components/ui/sheet"
+} from "@/components/ui/sheet";
+import Image from 'next/image';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -23,14 +24,7 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <a href="/" className="flex items-center gap-2">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            fill="currentColor"
-            className="h-8 w-8 text-primary"
-          >
-            <path d="M3.494 9.359c.772-1.214 2.13-2.004 3.693-2.004h1.455A4.502 4.502 0 0113.5 2.5a4.502 4.502 0 014.858 4.855v1.454c0 1.564.79 2.922 2.004 3.693l.001.002.002.001a2.25 2.25 0 01-1.186 4.113h-.001L19.18 21.5a2.25 2.25 0 01-2.122 1.5H7.016a2.25 2.25 0 01-2.122-1.498l-.001-.002-1.401-5.18a2.25 2.25 0 01-1.186-4.113l.001-.001.002-.002zM10.5 12a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0zm6 0a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0z" />
-          </svg>
+          <Image src="/high-resolutio-logo.png" alt="TruLeap Payments Logo" width={150} height={40} />
         </a>
 
         <nav className="hidden md:flex items-center gap-6">
@@ -63,15 +57,8 @@ export default function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center p-4 border-b">
                    <a href="/" className="flex items-center gap-2">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                      className="h-8 w-8 text-primary"
-                    >
-                      <path d="M3.494 9.359c.772-1.214 2.13-2.004 3.693-2.004h1.455A4.502 4.502 0 0113.5 2.5a4.502 4.502 0 014.858 4.855v1.454c0 1.564.79 2.922 2.004 3.693l.001.002.002.001a2.25 2.25 0 01-1.186 4.113h-.001L19.18 21.5a2.25 2.25 0 01-2.122 1.5H7.016a2.25 2.25 0 01-2.122-1.498l-.001-.002-1.401-5.18a2.25 2.25 0 01-1.186-4.113l.001-.001.002-.002zM10.5 12a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0zm6 0a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0z" />
-                    </svg>
-                  </a>
+                     <Image src="/high-resolutio-logo.png" alt="TruLeap Payments Logo" width={150} height={40} />
+                   </a>
                   <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(false)}>
                     <X className="h-6 w-6" />
                     <span className="sr-only">Close menu</span>
