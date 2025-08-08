@@ -197,7 +197,7 @@ export default function ServicesPage() {
                            We're fighting for fair fees, transparent pricing, and merchant empowerment coast to coast.
                         </p>
                         <Button variant="secondary" size="lg" className="mt-8 group">
-                            Get Your Free Quote
+                            Get in Touch
                             <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
                         </Button>
                     </CardContent>
