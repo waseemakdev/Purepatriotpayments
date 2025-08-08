@@ -20,6 +20,9 @@ export default function HeroSection() {
             <br />
             Your freedom.
           </h1>
+          <p className="text-xl md:text-2xl text-muted-foreground">
+            Shield U.S. merchants from hidden profit killers.
+          </p>
           
           <ul className="space-y-3">
             {benefits.map((benefit) => (
