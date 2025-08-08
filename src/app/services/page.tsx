@@ -42,10 +42,10 @@ export default function ServicesPage() {
         <section id="services-hero" className="py-20 md:py-32 text-center bg-card/50">
             <div className="container mx-auto px-4 md:px-6">
                 <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
-                    Our Services
+                    Stop Paying Credit Card Processing Fees
                 </h1>
                 <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-                    We offer a range of solutions to help you eliminate processing fees and take control of your revenue.
+                    Finally keep 100% of your revenue with America's only true zero-fee processing solution
                 </p>
             </div>
         </section>
