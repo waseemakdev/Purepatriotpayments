@@ -1,11 +1,12 @@
 import { Button } from '@/components/ui/button';
-import { Twitter, Linkedin, Facebook } from 'lucide-react';
+import { Twitter, Linkedin, Facebook, Instagram } from 'lucide-react';
 
 export default function Footer() {
   const socialLinks = [
+    { icon: <Facebook className="h-5 w-5" />, href: '#', name: 'Facebook' },
+    { icon: <Instagram className="h-5 w-5" />, href: '#', name: 'Instagram' },
     { icon: <Twitter className="h-5 w-5" />, href: '#', name: 'Twitter' },
     { icon: <Linkedin className="h-5 w-5" />, href: '#', name: 'LinkedIn' },
-    { icon: <Facebook className="h-5 w-5" />, href: '#', name: 'Facebook' },
   ];
 
   const footerLinks = [
