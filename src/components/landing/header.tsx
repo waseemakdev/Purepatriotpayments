@@ -13,9 +13,9 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { name: 'LTE', href: '#' },
-    { name: 'SMB', href: '#' },
-    { name: 'Ent', href: '#' },
+    { name: 'Home', href: '#' },
+    { name: 'Services', href: '#' },
+    { name: 'Blog', href: '#' },
   ];
 
   return (
