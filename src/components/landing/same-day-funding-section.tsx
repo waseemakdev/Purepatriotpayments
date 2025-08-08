@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import { Button } from '@/components/ui/button';
+import { ArrowRight } from 'lucide-react';
 
 export default function SameDayFundingSection() {
   return (
@@ -12,6 +14,10 @@ export default function SameDayFundingSection() {
             <p className="text-lg text-muted-foreground">
               With PurePatriotPayments, merchants never have to worry about cash flow delays. Our platform ensures that your funds are deposited into your account the very same day. This rapid turnaround allows you to manage operations and grow your business without financial bottlenecks. No more waiting days to get paid.
             </p>
+            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group">
+                Explore More
+                <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
+            </Button>
           </div>
           <div className="relative h-80 md:h-[400px] w-full">
             <Image
