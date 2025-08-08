@@ -24,10 +24,10 @@ export default function Home() {
         <ValuePropositionsSection />
         <CtaSection />
         <ComparisonSection />
+        <TrustedBySection />
         <EliminateFeesSection />
         <SameDayFundingSection />
         <FreeHardwareSection />
-        <TrustedBySection />
       </main>
       <Footer />
     </div>
