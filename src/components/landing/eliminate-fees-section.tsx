@@ -1,0 +1,30 @@
+import Image from 'next/image';
+
+export default function EliminateFeesSection() {
+  return (
+    <section id="eliminate-fees" className="py-20 md:py-32 bg-card/50">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid md:grid-cols-2 items-center gap-12">
+           <div className="relative h-80 md:h-[400px] w-full">
+            <Image
+              src="https://placehold.co/600x400.png"
+              alt="Eliminate credit card processing fees"
+              layout="fill"
+              objectFit="cover"
+              className="rounded-xl shadow-2xl"
+              data-ai-hint="payment processing savings"
+            />
+          </div>
+          <div className="space-y-6">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
+              Eliminate Credit Card Processing Fees
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              PurePatriotPayments empowers US merchants to completely eliminate credit card processing fees through innovative surcharging, cash discount, and dual pricing solutions. This approach levels the playing field for small and large businesses alike, ensuring you keep more of your hard-earned revenue. Our system is fully compliant with US regulations, so you can make the switch with confidence and peace of mind.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

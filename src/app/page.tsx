@@ -8,6 +8,7 @@ import ValuePropositionsSection from '@/components/landing/value-propositions-se
 import Footer from '@/components/landing/footer';
 import CtaSection from '@/components/landing/cta-section';
 import TrustedBySection from '@/components/landing/trusted-by-section';
+import EliminateFeesSection from '@/components/landing/eliminate-fees-section';
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <ValuePropositionsSection />
         <ComparisonSection />
         <TrustedBySection />
+        <EliminateFeesSection />
       </main>
       <Footer />
     </div>
