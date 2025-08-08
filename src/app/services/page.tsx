@@ -183,6 +183,27 @@ export default function ServicesPage() {
                 </div>
             </div>
         </section>
+        <section id="cta-services" className="py-20 md:py-24">
+            <div className="container mx-auto px-4 md:px-6">
+                <Card className="bg-primary text-primary-foreground text-center shadow-2xl">
+                    <CardContent className="p-12 md:p-16">
+                        <h2 className="font-headline text-3xl md:text-4xl font-bold">
+                            Become Part of the Merchant Freedom Movement
+                        </h2>
+                        <p className="mt-4 text-lg md:text-xl text-primary-foreground/80 max-w-3xl mx-auto">
+                            Join 1,200+ US Businesses Taking Back Their Profits.
+                        </p>
+                        <p className="mt-6 max-w-3xl mx-auto text-primary-foreground/70">
+                           We're fighting for fair fees, transparent pricing, and merchant empowerment coast to coast.
+                        </p>
+                        <Button variant="secondary" size="lg" className="mt-8 group">
+                            Get Your Free Quote
+                            <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                        </Button>
+                    </CardContent>
+                </Card>
+            </div>
+        </section>
       </main>
       <Footer />
     </div>
