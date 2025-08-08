@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Check, ArrowRight, ShieldCheck, Zap, Terminal } from 'lucide-react';
 import Image from 'next/image';
+import StorySection from '@/components/landing/story-section';
 
 export default function ServicesPage() {
   const services = [
@@ -139,6 +140,7 @@ export default function ServicesPage() {
                 </div>
             </div>
         </section>
+        <StorySection />
       </main>
       <Footer />
     </div>
