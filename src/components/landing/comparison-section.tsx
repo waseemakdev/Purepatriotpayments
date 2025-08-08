@@ -10,29 +10,28 @@ import { Card } from '@/components/ui/card';
 import { Check, X } from 'lucide-react';
 
 export default function ComparisonSection() {
-  const comparisonData = [
-    { feature: 'Credit Card Processing Fees', truleap: true, traditional: false },
-    { feature: 'Monthly Fees', truleap: true, traditional: false },
-    { feature: 'Same-Day Funding', truleap: true, traditional: false },
-    { feature: 'Free Hardware', truleap: true, traditional: false },
-    { feature: 'Transparent Pricing', truleap: true, traditional: false },
-    { feature: '24/7 Customer Support', truleap: true, traditional: true },
+    const comparisonData = [
+    { feature: 'Monthly Fees', traditional: '$50–$150', patriot: '$0' },
+    { feature: 'Equipment Lease', traditional: 'Often $500–$1,000', patriot: '100% Free Hardware' },
+    { feature: 'Hidden Fees', traditional: 'Buried in statements', patriot: 'Zero Hidden Fees' },
+    { feature: 'Long Contracts', traditional: '2–3 years + auto-renewal', patriot: 'No Contracts, Cancel Anytime' },
+    { feature: 'Generic Support', traditional: 'Offshore call centers', patriot: 'Live U.S. Based Advisors' },
+    { feature: 'You Pay Swipe Fees', traditional: '2%–4% on every sale', patriot: 'You Keep 100% of Your Revenue' },
+    { feature: 'No Legal Guidance', traditional: "You're on your own", patriot: 'Fully Compliant Setup + Free Signage' },
   ];
 
-  const IconCell = ({ value }: { value: boolean }) => (
-    <div className="flex justify-center">
-      {value ? (
-        <Check className="h-6 w-6 text-green-500 bg-green-100 rounded-full p-1" />
-      ) : (
-        <X className="h-6 w-6 text-red-500 bg-red-100 rounded-full p-1" />
-      )}
+  const PositiveCell = ({ text }: { text: string }) => (
+    <div className="flex justify-center items-center gap-2 text-primary">
+      <Check className="h-5 w-5 text-green-500" />
+      <span>{text}</span>
     </div>
   );
   
-  const FeatureCell = ({ feature, value }: { feature: string; value: boolean }) => (
-      <span className={`${!value ? 'line-through text-muted-foreground' : 'text-primary'}`}>
-          {feature}
-      </span>
+  const NegativeCell = ({ text }: { text: string }) => (
+    <div className="flex justify-center items-center gap-2 text-muted-foreground">
+       <X className="h-5 w-5 text-red-500" />
+      <span className="line-through">{text}</span>
+    </div>
   );
 
   return (
@@ -48,7 +47,7 @@ export default function ComparisonSection() {
           <Table className="text-base">
             <TableHeader className="bg-muted/50">
               <TableRow>
-                <TableHead className="w-1/2 font-bold text-primary pl-6">Feature</TableHead>
+                <TableHead className="w-1/3 font-bold text-primary pl-6">Feature</TableHead>
                 <TableHead className="text-center font-bold text-primary">Pure Patriot</TableHead>
                 <TableHead className="text-center font-bold text-muted-foreground">Traditional Processors</TableHead>
               </TableRow>
@@ -57,13 +56,13 @@ export default function ComparisonSection() {
               {comparisonData.map((item) => (
                 <TableRow key={item.feature} className="hover:bg-accent/10">
                   <TableCell className="font-medium pl-6">
-                    {item.feature.includes("Fees") ? <FeatureCell feature={item.feature} value={false} /> : item.feature}
+                    {item.feature}
                   </TableCell>
-                  <TableCell>
-                    <IconCell value={item.truleap} />
+                  <TableCell className="text-center">
+                    <span className="text-primary font-medium">{item.patriot}</span>
                   </TableCell>
-                  <TableCell>
-                    <IconCell value={item.traditional} />
+                  <TableCell className="text-center">
+                     <span className="text-muted-foreground line-through">{item.traditional}</span>
                   </TableCell>
                 </TableRow>
               ))}
