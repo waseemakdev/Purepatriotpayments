@@ -147,6 +147,24 @@ export default function ServicesPage() {
         </AnimatedSection>
 
         <AnimatedSection>
+            <section className="py-10">
+                 <div className="container mx-auto px-4 md:px-6">
+                    <Card className="shadow-2xl overflow-hidden">
+                        <div className="relative h-96 w-full">
+                            <Image 
+                                src="https://placehold.co/1200x400.png"
+                                alt="Zero-fee processing solution"
+                                layout="fill"
+                                objectFit="cover"
+                                data-ai-hint="payment freedom"
+                            />
+                        </div>
+                    </Card>
+                 </div>
+            </section>
+        </AnimatedSection>
+
+        <AnimatedSection>
             <section id="services-list" className="py-20 md:py-24">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center max-w-3xl mx-auto mb-16">
