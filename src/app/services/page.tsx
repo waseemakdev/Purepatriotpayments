@@ -2,7 +2,7 @@ import Header from '@/components/landing/header';
 import Footer from '@/components/landing/footer';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Check, ArrowRight, ShieldCheck, Zap, Terminal } from 'lucide-react';
+import { Check, ArrowRight, ShieldCheck, Zap, Terminal, Feather, Shield, Users } from 'lucide-react';
 import Image from 'next/image';
 import StorySection from '@/components/landing/story-section';
 
@@ -63,6 +63,24 @@ export default function ServicesPage() {
       description: 'Get enterprise-grade terminals shipped free plug-and-play setup. 24/7 support.',
     },
   ];
+
+  const values = [
+    {
+      icon: <Feather className="h-10 w-10 text-primary" />,
+      title: 'Freedom',
+      description: 'Your revenue, your rules. No fees, no limits.',
+    },
+    {
+      icon: <Shield className="h-10 w-10 text-primary" />,
+      title: 'Integrity',
+      description: 'Profit protection with ironclad compliance.',
+    },
+    {
+      icon: <Users className="h-10 w-10 text-primary" />,
+      title: 'Community',
+      description: 'Lifting local business. Your growth is our mission.',
+    },
+  ]
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -141,6 +159,30 @@ export default function ServicesPage() {
             </div>
         </section>
         <StorySection />
+        <section id="values" className="py-20 md:py-24">
+            <div className="container mx-auto px-4 md:px-6">
+                <div className="text-center max-w-3xl mx-auto mb-16">
+                    <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
+                        Our Values
+                    </h2>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {values.map((value) => (
+                         <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                            <CardHeader className="items-center">
+                                <div className="p-4 bg-accent/10 rounded-full mb-4">
+                                    {value.icon}
+                                </div>
+                                <CardTitle className="font-headline text-2xl text-primary">{value.title}</CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <p className="text-muted-foreground">{value.description}</p>
+                            </CardContent>
+                        </Card>
+                    ))}
+                </div>
+            </div>
+        </section>
       </main>
       <Footer />
     </div>
