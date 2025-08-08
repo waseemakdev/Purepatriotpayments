@@ -24,7 +24,7 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <a href="/" className="flex items-center gap-2">
-          <Image src="/high-resolutio-logo.png" alt="TruLeap Payments Logo" width={150} height={40} />
+          <Image src="/high-resolutio-logo.jpg" alt="TruLeap Payments Logo" width={150} height={40} />
         </a>
 
         <nav className="hidden md:flex items-center gap-6">
@@ -57,7 +57,7 @@ export default function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center p-4 border-b">
                    <a href="/" className="flex items-center gap-2">
-                     <Image src="/high-resolutio-logo.png" alt="TruLeap Payments Logo" width={150} height={40} />
+                     <Image src="/high-resolutio-logo.jpg" alt="TruLeap Payments Logo" width={150} height={40} />
                    </a>
                   <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(false)}>
                     <X className="h-6 w-6" />
