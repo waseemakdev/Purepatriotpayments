@@ -40,11 +40,8 @@ export default function ComparisonSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
-            The Pure Patriot Advantage
+            Why Merchants Choose Us
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            See how we stack up against the old way of doing things. We're not just different; we're better for your bottom line.
-          </p>
         </div>
 
         <Card className="mt-12 overflow-hidden shadow-xl">
