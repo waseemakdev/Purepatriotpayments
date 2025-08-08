@@ -22,7 +22,7 @@ export default function StorySection() {
                 A Message from Our Founder
               </h2>
               <blockquote className="text-lg text-primary-foreground/80 border-l-4 border-accent pl-4">
-                "We started Pure Patriot Payments because American business owners deserve a partner who fights for them, not against them. We're here to put an end to predatory practices and put profits back where they belong: in your pocket."
+                "I built Pure Patriot Payments because I've seen how the payment processing system is rigged, against businesses, against honesty, against American values."
               </blockquote>
               <div className="flex items-center gap-4 pt-4">
                 <Avatar className="h-16 w-16">
