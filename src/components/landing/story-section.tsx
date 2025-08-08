@@ -11,7 +11,7 @@ export default function StorySection() {
               Our Mission: Empowering Business Growth
             </h2>
             <p className="text-lg text-muted-foreground">
-              TruLeap Payments was founded by a team of industry veterans who saw firsthand how traditional payment processing fees were stifling small and medium-sized businesses. We knew there had to be a better way.
+              Pure Patriot Payments was founded by a team of industry veterans who saw firsthand how traditional payment processing fees were stifling small and medium-sized businesses. We knew there had to be a better way.
             </p>
             <p className="text-lg text-muted-foreground">
               Our mission is simple: to provide transparent, fair, and powerful payment solutions that help businesses keep more of their hard-earned money. We believe that by eliminating unnecessary fees, we can fuel innovation and empower entrepreneurs to achieve their dreams.
@@ -23,7 +23,7 @@ export default function StorySection() {
           <div className="relative h-80 md:h-full w-full">
             <Image
               src="https://placehold.co/600x400"
-              alt="TruLeap team in a meeting"
+              alt="Pure Patriot Payments team in a meeting"
               layout="fill"
               objectFit="cover"
               className="rounded-xl shadow-2xl"

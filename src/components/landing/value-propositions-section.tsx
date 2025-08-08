@@ -11,7 +11,7 @@ export default function ValuePropositionsSection() {
     {
       icon: <Zap className="h-8 w-8 text-primary" />,
       title: 'Fast, Same-Day Funding',
-      description: 'Why wait for your money? With TruLeap, you get access to your funds on the same day, improving your cash flow and business agility.',
+      description: 'Why wait for your money? With Pure Patriot Payments, you get access to your funds on the same day, improving your cash flow and business agility.',
     },
     {
       icon: <Terminal className="h-8 w-8 text-primary" />,
