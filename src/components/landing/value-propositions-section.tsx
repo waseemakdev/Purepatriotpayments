@@ -25,10 +25,10 @@ export default function ValuePropositionsSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
-            More Than Just Payments
+            Empowering Merchants with Transparent Payment Solutions
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            We're a partner in your growth, providing tools and services that make a real difference to your business.
+            PurePatriotPayments brings a groundbreaking initiative designed to eliminate unnecessary fees, hidden charges, and misleading practices from the world of credit card processing. Led by E.j. Ridings, former CEO of Trump Mortgage, our mission is to put merchants back in control of their revenue. With PurePatriotPayments, merchants can leverage surcharging, cash discount, and dual pricing features to shift credit card processing costs to the consumer while enjoying free hardware, zero monthly fees, same-day funding, and full legal compliance. Experience a new era of payment processing that prioritizes transparency, savings, and merchant empowerment.
           </p>
         </div>
 
