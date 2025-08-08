@@ -15,7 +15,7 @@ export default function Header() {
   const navItems = [
     { name: 'Home', href: '/' },
     { name: 'Services', href: '/services' },
-    { name: 'Blog', href: '#' },
+    { name: 'Blog', href: '/blog' },
   ];
 
   return (
