@@ -62,6 +62,14 @@ export default function ServicesPage() {
 
         <section id="services-list" className="py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-6">
+                 <div className="text-center max-w-3xl mx-auto mb-16">
+                    <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
+                        Our Services
+                    </h2>
+                    <p className="mt-4 text-lg text-muted-foreground">
+                        We offer a range of solutions to help you eliminate processing fees and take control of your revenue.
+                    </p>
+                </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {services.map((service) => (
                         <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
