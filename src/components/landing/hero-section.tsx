@@ -36,12 +36,11 @@ export default function HeroSection() {
         </div>
         <div className="relative h-80 md:h-[400px] w-full">
             <Image
-              src="https://placehold.co/600x400.png"
+              src="/hero-image.png"
               alt="Built for merchants, trusted by America"
               layout="fill"
               objectFit="cover"
               className="rounded-xl shadow-2xl"
-              data-ai-hint="payment terminal"
             />
           </div>
       </div>
