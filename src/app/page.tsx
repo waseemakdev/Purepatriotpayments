@@ -7,6 +7,7 @@ import ComparisonSection from '@/components/landing/comparison-section';
 import ValuePropositionsSection from '@/components/landing/value-propositions-section';
 import Footer from '@/components/landing/footer';
 import CtaSection from '@/components/landing/cta-section';
+import TrustedBySection from '@/components/landing/trusted-by-section';
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
         <StorySection />
         <ValuePropositionsSection />
         <ComparisonSection />
+        <TrustedBySection />
       </main>
       <Footer />
     </div>
