@@ -6,6 +6,7 @@ import StorySection from '@/components/landing/story-section';
 import ComparisonSection from '@/components/landing/comparison-section';
 import ValuePropositionsSection from '@/components/landing/value-propositions-section';
 import Footer from '@/components/landing/footer';
+import CtaSection from '@/components/landing/cta-section';
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <HeroSection />
         <StatisticsSection />
         <ProcessSection />
+        <CtaSection />
         <StorySection />
         <ValuePropositionsSection />
         <ComparisonSection />
