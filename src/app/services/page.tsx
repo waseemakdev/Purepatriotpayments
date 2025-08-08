@@ -1,3 +1,5 @@
+
+'use client';
 import Header from '@/components/landing/header';
 import Footer from '@/components/landing/footer';
 import { Button } from '@/components/ui/button';
@@ -5,6 +7,51 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Check, ArrowRight, ShieldCheck, Zap, Terminal, Feather, Shield, Users } from 'lucide-react';
 import Image from 'next/image';
 import StorySection from '@/components/landing/story-section';
+import { useEffect, useRef, useState } from 'react';
+import { cn } from '@/lib/utils';
+
+const AnimatedSection = ({ children, className }: { children: React.ReactNode, className?: string }) => {
+    const ref = useRef<HTMLDivElement>(null);
+    const [isVisible, setIsVisible] = useState(false);
+
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.unobserve(entry.target);
+                }
+            },
+            {
+                threshold: 0.1,
+            }
+        );
+
+        if (ref.current) {
+            observer.observe(ref.current);
+        }
+
+        return () => {
+            if (ref.current) {
+                observer.unobserve(ref.current);
+            }
+        };
+    }, []);
+
+    return (
+        <div
+            ref={ref}
+            className={cn(
+                'transition-all duration-700 ease-out',
+                isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10',
+                className
+            )}
+        >
+            {children}
+        </div>
+    );
+};
+
 
 export default function ServicesPage() {
   const services = [
@@ -86,126 +133,136 @@ export default function ServicesPage() {
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-1 bg-background pt-20">
-        <section id="services-hero" className="py-20 md:py-32 text-center bg-card/50 animate-fade-in-up">
-            <div className="container mx-auto px-4 md:px-6">
-                <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
-                    Stop Paying Credit Card Processing Fees
-                </h1>
-                <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-                    Finally keep 100% of your revenue with America's only true zero-fee processing solution
-                </p>
-            </div>
-        </section>
-
-        <section id="services-list" className="py-20 md:py-24 animate-fade-in-up animation-delay-200">
-            <div className="container mx-auto px-4 md:px-6">
-                 <div className="text-center max-w-3xl mx-auto mb-16">
-                    <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
-                        Our Services
-                    </h2>
-                    <p className="mt-4 text-lg text-muted-foreground">
-                        We offer a range of solutions to help you eliminate processing fees and take control of your revenue.
+        <AnimatedSection>
+            <section id="services-hero" className="py-20 md:py-32 text-center bg-card/50">
+                <div className="container mx-auto px-4 md:px-6">
+                    <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
+                        Stop Paying Credit Card Processing Fees
+                    </h1>
+                    <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
+                        Finally keep 100% of your revenue with America's only true zero-fee processing solution
                     </p>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {services.map((service, index) => (
-                        <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden animate-fade-in-up" style={{animationDelay: `${200 * (index + 1)}ms`}}>
-                            <div className="relative h-56 w-full">
-                                <Image
-                                    src={service.imageUrl}
-                                    alt={service.imageAlt}
-                                    layout="fill"
-                                    objectFit="cover"
-                                    data-ai-hint={service.dataAiHint}
-                                />
-                            </div>
-                            <CardHeader>
-                                <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
-                                <CardDescription>{service.description}</CardDescription>
-                            </CardHeader>
-                            <CardContent className="flex-grow flex flex-col justify-between">
-                               <ul className="space-y-3 mb-6">
-                                    {service.features.map((feature) => (
-                                        <li key={feature} className="flex items-start gap-3">
-                                            <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                                            <span className="text-foreground/80">{feature}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                               <Button className="w-full mt-auto group">
-                                    Learn More
-                                    <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
-                                </Button>
-                            </CardContent>
-                        </Card>
-                    ))}
-                </div>
-            </div>
-        </section>
+            </section>
+        </AnimatedSection>
 
-        <section id="benefits" className="py-20 md:py-24 bg-card/50 animate-fade-in-up animation-delay-300">
-            <div className="container mx-auto px-4 md:px-6">
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-                    {benefits.map((benefit) => (
-                        <div key={benefit.title} className="flex flex-col items-center">
-                            <div className="p-4 bg-accent/20 rounded-full mb-4">
-                                {benefit.icon}
-                            </div>
-                            <h3 className="font-headline text-2xl font-bold text-primary">{benefit.title}</h3>
-                            <p className="mt-2 text-muted-foreground">{benefit.description}</p>
-                        </div>
-                    ))}
-                </div>
-            </div>
-        </section>
-        <div className="animate-fade-in-up animation-delay-400">
-          <StorySection />
-        </div>
-        <section id="values" className="py-20 md:py-24 animate-fade-in-up animation-delay-500">
-            <div className="container mx-auto px-4 md:px-6">
-                <div className="text-center max-w-3xl mx-auto mb-16">
-                    <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
-                        Our Values
-                    </h2>
-                </div>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    {values.map((value, index) => (
-                         <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 animate-fade-in-up" style={{animationDelay: `${200 * (index + 1)}ms`}}>
-                            <CardHeader className="items-center">
-                                <div className="p-4 bg-accent/10 rounded-full mb-4">
-                                    {value.icon}
-                                </div>
-                                <CardTitle className="font-headline text-2xl text-primary">{value.title}</CardTitle>
-                            </CardHeader>
-                            <CardContent>
-                                <p className="text-muted-foreground">{value.description}</p>
-                            </CardContent>
-                        </Card>
-                    ))}
-                </div>
-            </div>
-        </section>
-        <section id="cta-services" className="py-20 md:py-24 animate-fade-in-up animation-delay-600">
-            <div className="container mx-auto px-4 md:px-6">
-                <Card className="bg-primary text-primary-foreground text-center shadow-2xl">
-                    <CardContent className="p-12 md:p-16">
-                        <h2 className="font-headline text-3xl md:text-4xl font-bold">
-                            Become Part of the Merchant Freedom Movement
+        <AnimatedSection>
+            <section id="services-list" className="py-20 md:py-24">
+                <div className="container mx-auto px-4 md:px-6">
+                    <div className="text-center max-w-3xl mx-auto mb-16">
+                        <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
+                            Our Services
                         </h2>
-                        <p className="mt-4 text-lg md:text-xl text-primary-foreground/80 max-w-3xl mx-auto">
-                            Join 1,200+ US Businesses Taking Back Their Profits.
+                        <p className="mt-4 text-lg text-muted-foreground">
+                            We offer a range of solutions to help you eliminate processing fees and take control of your revenue.
                         </p>
-                        <p className="mt-6 max-w-3xl mx-auto text-primary-foreground/70">
-                           We're fighting for fair fees, transparent pricing, and merchant empowerment coast to coast.
-                        </p>
-                        <Button variant="secondary" size="lg" className="mt-8 group">
-                            Get in Touch
-                            <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
-                        </Button>
-                    </CardContent>
-                </Card>
-            </div>
-        </section>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {services.map((service, index) => (
+                             <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
+                                <div className="relative h-56 w-full">
+                                    <Image
+                                        src={service.imageUrl}
+                                        alt={service.imageAlt}
+                                        layout="fill"
+                                        objectFit="cover"
+                                        data-ai-hint={service.dataAiHint}
+                                    />
+                                </div>
+                                <CardHeader>
+                                    <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
+                                    <CardDescription>{service.description}</CardDescription>
+                                </CardHeader>
+                                <CardContent className="flex-grow flex flex-col justify-between">
+                                <ul className="space-y-3 mb-6">
+                                        {service.features.map((feature) => (
+                                            <li key={feature} className="flex items-start gap-3">
+                                                <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                                                <span className="text-foreground/80">{feature}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                <Button className="w-full mt-auto group">
+                                        Learn More
+                                        <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                                    </Button>
+                                </CardContent>
+                            </Card>
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </AnimatedSection>
+
+        <AnimatedSection>
+            <section id="benefits" className="py-20 md:py-24 bg-card/50">
+                <div className="container mx-auto px-4 md:px-6">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                        {benefits.map((benefit) => (
+                            <div key={benefit.title} className="flex flex-col items-center">
+                                <div className="p-4 bg-accent/20 rounded-full mb-4">
+                                    {benefit.icon}
+                                </div>
+                                <h3 className="font-headline text-2xl font-bold text-primary">{benefit.title}</h3>
+                                <p className="mt-2 text-muted-foreground">{benefit.description}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </AnimatedSection>
+        <AnimatedSection>
+          <StorySection />
+        </AnimatedSection>
+        <AnimatedSection>
+            <section id="values" className="py-20 md:py-24">
+                <div className="container mx-auto px-4 md:px-6">
+                    <div className="text-center max-w-3xl mx-auto mb-16">
+                        <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
+                            Our Values
+                        </h2>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        {values.map((value) => (
+                            <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                                <CardHeader className="items-center">
+                                    <div className="p-4 bg-accent/10 rounded-full mb-4">
+                                        {value.icon}
+                                    </div>
+                                    <CardTitle className="font-headline text-2xl text-primary">{value.title}</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <p className="text-muted-foreground">{value.description}</p>
+                                </CardContent>
+                            </Card>
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </AnimatedSection>
+        <AnimatedSection>
+            <section id="cta-services" className="py-20 md:py-24">
+                <div className="container mx-auto px-4 md:px-6">
+                    <Card className="bg-primary text-primary-foreground text-center shadow-2xl">
+                        <CardContent className="p-12 md:p-16">
+                            <h2 className="font-headline text-3xl md:text-4xl font-bold">
+                                Become Part of the Merchant Freedom Movement
+                            </h2>
+                            <p className="mt-4 text-lg md:text-xl text-primary-foreground/80 max-w-3xl mx-auto">
+                                Join 1,200+ US Businesses Taking Back Their Profits.
+                            </p>
+                            <p className="mt-6 max-w-3xl mx-auto text-primary-foreground/70">
+                            We're fighting for fair fees, transparent pricing, and merchant empowerment coast to coast.
+                            </p>
+                            <Button variant="secondary" size="lg" className="mt-8 group">
+                                Get in Touch
+                                <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                            </Button>
+                        </CardContent>
+                    </Card>
+                </div>
+            </section>
+        </AnimatedSection>
       </main>
       <Footer />
     </div>
