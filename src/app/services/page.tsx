@@ -86,7 +86,7 @@ export default function ServicesPage() {
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-1 bg-background pt-20">
-        <section id="services-hero" className="py-20 md:py-32 text-center bg-card/50">
+        <section id="services-hero" className="py-20 md:py-32 text-center bg-card/50 animate-fade-in-up">
             <div className="container mx-auto px-4 md:px-6">
                 <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
                     Stop Paying Credit Card Processing Fees
@@ -97,7 +97,7 @@ export default function ServicesPage() {
             </div>
         </section>
 
-        <section id="services-list" className="py-20 md:py-24">
+        <section id="services-list" className="py-20 md:py-24 animate-fade-in-up animation-delay-200">
             <div className="container mx-auto px-4 md:px-6">
                  <div className="text-center max-w-3xl mx-auto mb-16">
                     <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
@@ -108,8 +108,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {services.map((service) => (
-                        <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
+                    {services.map((service, index) => (
+                        <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden animate-fade-in-up" style={{animationDelay: `${200 * (index + 1)}ms`}}>
                             <div className="relative h-56 w-full">
                                 <Image
                                     src={service.imageUrl}
@@ -143,7 +143,7 @@ export default function ServicesPage() {
             </div>
         </section>
 
-        <section id="benefits" className="py-20 md:py-24 bg-card/50">
+        <section id="benefits" className="py-20 md:py-24 bg-card/50 animate-fade-in-up animation-delay-300">
             <div className="container mx-auto px-4 md:px-6">
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
                     {benefits.map((benefit) => (
@@ -158,8 +158,10 @@ export default function ServicesPage() {
                 </div>
             </div>
         </section>
-        <StorySection />
-        <section id="values" className="py-20 md:py-24">
+        <div className="animate-fade-in-up animation-delay-400">
+          <StorySection />
+        </div>
+        <section id="values" className="py-20 md:py-24 animate-fade-in-up animation-delay-500">
             <div className="container mx-auto px-4 md:px-6">
                 <div className="text-center max-w-3xl mx-auto mb-16">
                     <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
@@ -167,8 +169,8 @@ export default function ServicesPage() {
                     </h2>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    {values.map((value) => (
-                         <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    {values.map((value, index) => (
+                         <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 animate-fade-in-up" style={{animationDelay: `${200 * (index + 1)}ms`}}>
                             <CardHeader className="items-center">
                                 <div className="p-4 bg-accent/10 rounded-full mb-4">
                                     {value.icon}
@@ -183,7 +185,7 @@ export default function ServicesPage() {
                 </div>
             </div>
         </section>
-        <section id="cta-services" className="py-20 md:py-24">
+        <section id="cta-services" className="py-20 md:py-24 animate-fade-in-up animation-delay-600">
             <div className="container mx-auto px-4 md:px-6">
                 <Card className="bg-primary text-primary-foreground text-center shadow-2xl">
                     <CardContent className="p-12 md:p-16">
