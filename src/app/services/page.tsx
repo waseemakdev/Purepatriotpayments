@@ -3,6 +3,7 @@ import Footer from '@/components/landing/footer';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Check, ArrowRight } from 'lucide-react';
+import Image from 'next/image';
 
 export default function ServicesPage() {
   const services = [
@@ -14,6 +15,9 @@ export default function ServicesPage() {
         'Automated fee calculation',
         'Clear customer communication',
       ],
+      imageUrl: 'https://placehold.co/600x400.png',
+      imageAlt: 'Surcharging Program',
+      dataAiHint: 'payment surcharge'
     },
     {
       title: 'Cash Discount Program',
@@ -23,6 +27,9 @@ export default function ServicesPage() {
         'Reduces credit card usage',
         'Simple to implement',
       ],
+      imageUrl: 'https://placehold.co/600x400.png',
+      imageAlt: 'Cash Discount Program',
+      dataAiHint: 'cash discount'
     },
     {
       title: 'Dual Pricing',
@@ -32,6 +39,9 @@ export default function ServicesPage() {
         'Encourages cash transactions',
         'Works with all major credit cards',
       ],
+      imageUrl: 'https://placehold.co/600x400.png',
+      imageAlt: 'Dual Pricing',
+      dataAiHint: 'dual pricing'
     },
   ];
 
@@ -54,7 +64,16 @@ export default function ServicesPage() {
             <div className="container mx-auto px-4 md:px-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {services.map((service) => (
-                        <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                        <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
+                            <div className="relative h-56 w-full">
+                                <Image
+                                    src={service.imageUrl}
+                                    alt={service.imageAlt}
+                                    layout="fill"
+                                    objectFit="cover"
+                                    data-ai-hint={service.dataAiHint}
+                                />
+                            </div>
                             <CardHeader>
                                 <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
                                 <CardDescription>{service.description}</CardDescription>
