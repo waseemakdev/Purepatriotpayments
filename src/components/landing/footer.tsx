@@ -32,7 +32,15 @@ export default function Footer() {
                     <path d="M3.494 9.359c.772-1.214 2.13-2.004 3.693-2.004h1.455A4.502 4.502 0 0113.5 2.5a4.502 4.502 0 014.858 4.855v1.454c0 1.564.79 2.922 2.004 3.693l.001.002.002.001a2.25 2.25 0 01-1.186 4.113h-.001L19.18 21.5a2.25 2.25 0 01-2.122 1.5H7.016a2.25 2.25 0 01-2.122-1.498l-.001-.002-1.401-5.18a2.25 2.25 0 01-1.186-4.113l.001-.001.002-.002zM10.5 12a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0zm6 0a1.5 1.5 0 10-3 0 1.5 1.5 0 003 0z" />
                   </svg>
                 </a>
-                <p className="text-primary-foreground/70 text-sm">Simplified Payments, Amplified Savings.</p>
+                 <div className="flex items-center gap-2">
+                    {socialLinks.map((social) => (
+                    <Button key={social.name} variant="ghost" size="icon" asChild className="text-primary-foreground/70 hover:text-primary-foreground hover:bg-white/10">
+                        <a href={social.href} aria-label={social.name}>
+                        {social.icon}
+                        </a>
+                    </Button>
+                    ))}
+                </div>
             </div>
             <div className="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8">
                 <div>
@@ -68,15 +76,6 @@ export default function Footer() {
           <p className="text-sm text-primary-foreground/70">
             &copy; {new Date().getFullYear()} Pure Patriot Payments, Inc. All rights reserved.
           </p>
-          <div className="flex items-center gap-2 mt-4 sm:mt-0">
-            {socialLinks.map((social) => (
-              <Button key={social.name} variant="ghost" size="icon" asChild className="text-primary-foreground/70 hover:text-primary-foreground hover:bg-white/10">
-                <a href={social.href} aria-label={social.name}>
-                  {social.icon}
-                </a>
-              </Button>
-            ))}
-          </div>
         </div>
       </div>
     </footer>
