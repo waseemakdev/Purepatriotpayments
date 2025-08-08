@@ -2,7 +2,7 @@ import Header from '@/components/landing/header';
 import Footer from '@/components/landing/footer';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Check, ArrowRight } from 'lucide-react';
+import { Check, ArrowRight, ShieldCheck, Zap, Terminal } from 'lucide-react';
 import Image from 'next/image';
 
 export default function ServicesPage() {
@@ -42,6 +42,24 @@ export default function ServicesPage() {
       imageUrl: 'https://placehold.co/600x400.png',
       imageAlt: 'Dual Pricing',
       dataAiHint: 'dual pricing'
+    },
+  ];
+
+  const benefits = [
+    {
+      icon: <ShieldCheck className="h-10 w-10 text-primary" />,
+      title: 'Fee Elimination',
+      description: 'Legally pass credit card processing costs to customers using compliant models.',
+    },
+    {
+      icon: <Zap className="h-10 w-10 text-primary" />,
+      title: 'Rapid Funding',
+      description: 'Receive your money same day. No more cash flow gaps.',
+    },
+    {
+      icon: <Terminal className="h-10 w-10 text-primary" />,
+      title: 'Free Hardware',
+      description: 'Get enterprise-grade terminals shipped free plug-and-play setup. 24/7 support.',
     },
   ];
 
@@ -101,6 +119,22 @@ export default function ServicesPage() {
                                 </Button>
                             </CardContent>
                         </Card>
+                    ))}
+                </div>
+            </div>
+        </section>
+
+        <section id="benefits" className="py-20 md:py-24 bg-card/50">
+            <div className="container mx-auto px-4 md:px-6">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    {benefits.map((benefit) => (
+                        <div key={benefit.title} className="flex flex-col items-center">
+                            <div className="p-4 bg-accent/20 rounded-full mb-4">
+                                {benefit.icon}
+                            </div>
+                            <h3 className="font-headline text-2xl font-bold text-primary">{benefit.title}</h3>
+                            <p className="mt-2 text-muted-foreground">{benefit.description}</p>
+                        </div>
                     ))}
                 </div>
             </div>
