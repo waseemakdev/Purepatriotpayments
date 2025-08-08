@@ -1,3 +1,5 @@
+'use client';
+
 import Header from '@/components/landing/header';
 import HeroSection from '@/components/landing/hero-section';
 import StatisticsSection from '@/components/landing/statistics-section';
@@ -11,23 +13,46 @@ import TrustedBySection from '@/components/landing/trusted-by-section';
 import EliminateFeesSection from '@/components/landing/eliminate-fees-section';
 import SameDayFundingSection from '@/components/landing/same-day-funding-section';
 import FreeHardwareSection from '@/components/landing/free-hardware-section';
+import AnimatedSection from '@/components/animated-section';
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-1">
-        <HeroSection />
-        <StatisticsSection />
-        <ProcessSection />
-        <StorySection />
-        <ValuePropositionsSection />
-        <CtaSection />
-        <ComparisonSection />
-        <TrustedBySection />
-        <EliminateFeesSection />
-        <SameDayFundingSection />
-        <FreeHardwareSection />
+        <AnimatedSection>
+          <HeroSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <StatisticsSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <ProcessSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <StorySection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <ValuePropositionsSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <CtaSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <ComparisonSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <TrustedBySection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <EliminateFeesSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <SameDayFundingSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <FreeHardwareSection />
+        </AnimatedSection>
       </main>
       <Footer />
     </div>
