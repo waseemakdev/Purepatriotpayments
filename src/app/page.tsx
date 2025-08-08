@@ -9,6 +9,7 @@ import Footer from '@/components/landing/footer';
 import CtaSection from '@/components/landing/cta-section';
 import TrustedBySection from '@/components/landing/trusted-by-section';
 import EliminateFeesSection from '@/components/landing/eliminate-fees-section';
+import SameDayFundingSection from '@/components/landing/same-day-funding-section';
 
 export default function Home() {
   return (
@@ -18,12 +19,13 @@ export default function Home() {
         <HeroSection />
         <StatisticsSection />
         <ProcessSection />
-        <CtaSection />
         <StorySection />
         <ValuePropositionsSection />
+        <CtaSection />
         <ComparisonSection />
-        <TrustedBySection />
         <EliminateFeesSection />
+        <SameDayFundingSection />
+        <TrustedBySection />
       </main>
       <Footer />
     </div>

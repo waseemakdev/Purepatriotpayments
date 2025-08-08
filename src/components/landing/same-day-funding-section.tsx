@@ -1,0 +1,30 @@
+import Image from 'next/image';
+
+export default function SameDayFundingSection() {
+  return (
+    <section id="same-day-funding" className="py-20 md:py-32 bg-background">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid md:grid-cols-2 items-center gap-12">
+          <div className="space-y-6">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
+              Fast, Reliable Same Day Funding
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              With PurePatriotPayments, merchants never have to worry about cash flow delays. Our platform ensures that your funds are deposited into your account the very same day. This rapid turnaround allows you to manage operations and grow your business without financial bottlenecks. No more waiting days to get paid.
+            </p>
+          </div>
+          <div className="relative h-80 md:h-[400px] w-full">
+            <Image
+              src="https://placehold.co/600x400.png"
+              alt="Fast, Reliable Same Day Funding"
+              layout="fill"
+              objectFit="cover"
+              className="rounded-xl shadow-2xl"
+              data-ai-hint="fast money transfer"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
