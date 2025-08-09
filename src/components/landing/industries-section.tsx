@@ -14,7 +14,7 @@ export default function IndustriesSection() {
     },
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1592861956120-e524fc739696?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Restaurant',
           'data-ai-hint': 'restaurant interior'
       },
