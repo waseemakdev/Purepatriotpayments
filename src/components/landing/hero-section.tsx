@@ -12,11 +12,22 @@ export default function HeroSection() {
   ];
 
   return (
-    <section id="hero" className="bg-background">
-      <div className="container mx-auto px-4 md:px-6 pt-32 pb-10 md:pt-48 md:pb-16">
+    <section id="hero" className="relative bg-background text-white">
+      <div className="absolute inset-0">
+        <Image
+          src="https://placehold.co/1920x1080.png"
+          alt="Abstract background"
+          layout="fill"
+          objectFit="cover"
+          className="opacity-20"
+          data-ai-hint="abstract background"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary to-primary/70" />
+      </div>
+      <div className="relative container mx-auto px-4 md:px-6 pt-32 pb-10 md:pt-48 md:pb-16">
         <div className="grid md:grid-cols-2 items-center gap-12">
             <div className="space-y-8">
-            <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
+            <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary-foreground">
                 Your payments. Your power.
                 <br />
                 Your freedom.
@@ -25,13 +36,13 @@ export default function HeroSection() {
             <ul className="space-y-3">
                 {benefits.map((benefit) => (
                 <li key={benefit} className="flex items-center gap-3">
-                    <CheckCircle2 className="h-6 w-6 text-primary bg-primary/10 rounded-full p-1" />
-                    <span className="text-lg text-foreground/80">{benefit}</span>
+                    <CheckCircle2 className="h-6 w-6 text-accent bg-accent/20 rounded-full p-1" />
+                    <span className="text-lg text-primary-foreground/80">{benefit}</span>
                 </li>
                 ))}
             </ul>
 
-            <Button size="lg" className="w-full sm:w-auto shadow-lg hover:shadow-xl transition-shadow group">
+            <Button size="lg" variant="secondary" className="w-full sm:w-auto shadow-lg hover:shadow-xl transition-shadow group">
                 I'm Interested <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
             </div>
@@ -47,7 +58,7 @@ export default function HeroSection() {
             </div>
         </div>
         <div className="text-center mt-16">
-            <p className="text-xl md:text-2xl font-bold text-muted-foreground">
+            <p className="text-xl md:text-2xl font-bold text-primary-foreground/70">
                 Shield U.S. merchants from hidden profit killers.
             </p>
         </div>
