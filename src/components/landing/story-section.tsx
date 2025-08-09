@@ -8,9 +8,9 @@ export default function StorySection() {
       <div className="container mx-auto px-4 md:px-6">
         <Card className="bg-primary text-primary-foreground border-none shadow-2xl overflow-hidden">
           <div className="grid md:grid-cols-3 items-center">
-            <div className="md:col-span-1 relative h-80 md:h-[500px] w-full">
+            <div className="md:col-span-1 relative h-80 md:h-[500px] w-full flex items-center justify-center">
               <Image
-                src="https://placehold.co/400x600.png"
+                src="/EJ profile.jpg"
                 alt="Founder of Pure Patriot Payments"
                 layout="fill"
                 objectFit="cover"
@@ -27,7 +27,7 @@ export default function StorySection() {
               <div className="flex items-center gap-4 pt-4">
                  <div className="relative h-16 w-16 rounded-full overflow-hidden">
                     <Image
-                        src="https://placehold.co/100x100.png"
+                        src="/EJ profile.jpg"
                         alt="Founder"
                         layout="fill"
                         objectFit="cover"
