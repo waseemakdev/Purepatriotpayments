@@ -11,11 +11,13 @@ import { Input } from '@/components/ui/input';
 import Image from 'next/image';
 import { useToast } from '@/hooks/use-toast';
 import { ArrowRight } from 'lucide-react';
+import { Textarea } from './ui/textarea';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
   email: z.string().email({ message: 'Please enter a valid email.' }),
   phone: z.string().min(10, { message: 'Please enter a valid phone number.' }),
+  message: z.string().optional(),
 });
 
 export default function ContactModal() {
@@ -28,6 +30,7 @@ export default function ContactModal() {
       name: '',
       email: '',
       phone: '',
+      message: '',
     },
   });
 
@@ -88,6 +91,19 @@ export default function ContactModal() {
                                 <FormLabel>Phone Number</FormLabel>
                                 <FormControl>
                                     <Input placeholder="(555) 555-5555" {...field} />
+                                </FormControl>
+                                <FormMessage />
+                            </FormItem>
+                        )}
+                    />
+                     <FormField
+                        control={form.control}
+                        name="message"
+                        render={({ field }) => (
+                            <FormItem>
+                                <FormLabel>Message</FormLabel>
+                                <FormControl>
+                                    <Textarea placeholder="Tell us a little about your business..." {...field} />
                                 </FormControl>
                                 <FormMessage />
                             </FormItem>
