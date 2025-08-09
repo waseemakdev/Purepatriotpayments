@@ -29,7 +29,7 @@ export default function Header() {
 
         <nav className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
-            <a key={item.name} href={item.href} className="text-foreground/80 transition-colors font-medium text-sm px-4 py-2">
+            <a key={item.name} href={item.href} className="text-foreground/80 hover:text-foreground transition-colors font-medium text-sm px-4 py-2">
               {item.name}
             </a>
           ))}
