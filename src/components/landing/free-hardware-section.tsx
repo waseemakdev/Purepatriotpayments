@@ -9,7 +9,7 @@ export default function FreeHardwareSection() {
         <div className="grid md:grid-cols-2 items-center gap-12">
           <div className="relative h-80 md:h-[400px] w-full">
             <Image
-              src="https://placehold.co/600x400.png"
+              src="https://images.unsplash.com/photo-1746201175390-3e02c20b890b?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
               alt="Free payment hardware"
               layout="fill"
               objectFit="cover"
