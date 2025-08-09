@@ -7,8 +7,8 @@ export default function StorySection() {
     <section id="story" className="py-20 md:py-32">
       <div className="container mx-auto px-4 md:px-6">
         <Card className="bg-primary text-primary-foreground border-none shadow-2xl overflow-hidden">
-          <div className="grid md:grid-cols-2 items-center">
-            <div className="relative h-80 md:h-[500px] w-full">
+          <div className="grid md:grid-cols-5 items-center">
+            <div className="relative h-80 md:h-[500px] w-full md:col-span-2">
               <Image
                 src="/EJ profile.jpg"
                 alt="Founder of Pure Patriot Payments"
@@ -18,7 +18,7 @@ export default function StorySection() {
                 data-ai-hint="business founder portrait"
               />
             </div>
-            <div className="p-8 md:p-16 space-y-6">
+            <div className="p-8 md:p-16 space-y-6 md:col-span-3">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">
                 Our Mission
               </h2>
