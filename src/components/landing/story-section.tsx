@@ -35,8 +35,8 @@ export default function StorySection() {
                     />
                 </div>
                 <div>
-                  <p className="font-bold text-lg">John Doe</p>
-                  <p className="text-primary-foreground/70">Founder & CEO, Pure Patriot Payments</p>
+                  <p className="font-bold text-lg">E.J. Ridings</p>
+                  <p className="text-primary-foreground/70">Entrepreneur. American Patriot. Freedom-driven innovator. A veteran of Wall Street, Main Street, and the front lines of fintech reform. Former chairman and CEO Trump Mordgage.</p>
                 </div>
               </div>
             </div>
