@@ -1,5 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Image from 'next/image';
+import { Button } from '@/components/ui/button';
+import { ArrowRight } from 'lucide-react';
 
 export default function IndustriesSection() {
   const industries = [
@@ -75,6 +77,12 @@ export default function IndustriesSection() {
               </CardContent>
             </Card>
           ))}
+        </div>
+        <div className="text-center mt-16">
+            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group">
+                Explore Our Solutions
+                <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
+            </Button>
         </div>
       </div>
     </section>
