@@ -40,7 +40,7 @@ export default function Footer() {
                     <h4 className="font-semibold text-primary-foreground mb-4">Company</h4>
                     <ul className="space-y-2">
                         {companyLinks.map((link) => (
-                             <li><a href={link.href} className="text-primary-foreground/70 hover:text-primary-foreground">{link.name}</a></li>
+                             <li key={link.name}><a href={link.href} className="text-primary-foreground/70 hover:text-primary-foreground">{link.name}</a></li>
                         ))}
                     </ul>
                 </div>
