@@ -10,13 +10,11 @@ export default function Footer() {
     { icon: <Linkedin className="h-5 w-5" />, href: '#', name: 'LinkedIn' },
   ];
 
-  const footerLinks = [
-      { name: 'About Us', href: '#' },
-      { name: 'Careers', href: '#' },
-      { name: 'Press', href: '#' },
-      { name: 'Contact', href: '#' },
-      { name: 'Privacy Policy', href: '#' },
-      { name: 'Terms of Service', href: '#' },
+  const companyLinks = [
+      { name: 'Home', href: '/' },
+      { name: 'Services', href: '/services' },
+      { name: 'About Us', href: '/about' },
+      { name: 'Blog', href: '/blog' },
   ]
 
   return (
@@ -39,21 +37,11 @@ export default function Footer() {
             </div>
             <div className="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8">
                 <div>
-                    <h4 className="font-semibold text-primary-foreground mb-4">Products</h4>
-                    <ul className="space-y-2">
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">LTE</a></li>
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">SMB</a></li>
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">Enterprise</a></li>
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">Pricing</a></li>
-                    </ul>
-                </div>
-                 <div>
                     <h4 className="font-semibold text-primary-foreground mb-4">Company</h4>
                     <ul className="space-y-2">
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">About Us</a></li>
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">Careers</a></li>
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">Press</a></li>
-                        <li><a href="#" className="text-primary-foreground/70 hover:text-primary-foreground">Contact</a></li>
+                        {companyLinks.map((link) => (
+                             <li><a href={link.href} className="text-primary-foreground/70 hover:text-primary-foreground">{link.name}</a></li>
+                        ))}
                     </ul>
                 </div>
                 <div>
