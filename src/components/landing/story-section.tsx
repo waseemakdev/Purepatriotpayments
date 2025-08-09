@@ -7,17 +7,17 @@ export default function StorySection() {
     <section id="story" className="py-20 md:py-32">
       <div className="container mx-auto px-4 md:px-6">
         <Card className="bg-primary text-primary-foreground border-none shadow-2xl overflow-hidden">
-          <div className="grid md:grid-cols-2 items-center">
-            <div className="relative h-80 md:h-full w-full min-h-[300px]">
+          <div className="grid md:grid-cols-3 items-center">
+            <div className="md:col-span-1 relative h-64 md:h-80 w-full">
               <Image
-                src="https://placehold.co/600x800.png"
+                src="https://placehold.co/400x600.png"
                 alt="Founder of Pure Patriot Payments"
                 layout="fill"
                 objectFit="cover"
                 data-ai-hint="business founder portrait"
               />
             </div>
-            <div className="p-8 md:p-12 space-y-6">
+            <div className="md:col-span-2 p-8 md:p-16 space-y-6">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">
                 Our Mission
               </h2>
