@@ -1,8 +1,11 @@
+'use client';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { useContactModal } from '@/context/contact-modal-context';
 
 export default function EliminateFeesSection() {
+  const { setIsOpen } = useContactModal();
   return (
     <section id="eliminate-fees" className="py-20 md:py-32 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
@@ -24,7 +27,7 @@ export default function EliminateFeesSection() {
             <p className="text-lg text-muted-foreground">
               PurePatriotPayments empowers US merchants to completely eliminate credit card processing fees through innovative surcharging, cash discount, and dual pricing solutions. This approach levels the playing field for small and large businesses alike, ensuring you keep more of your hard-earned revenue. Our system is fully compliant with US regulations, so you can make the switch with confidence and peace of mind.
             </p>
-            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group">
+            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group" onClick={() => setIsOpen(true)}>
                 Explore More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>

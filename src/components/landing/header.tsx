@@ -9,9 +9,11 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import Image from 'next/image';
+import { useContactModal } from '@/context/contact-modal-context';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { setIsOpen } = useContactModal();
 
   const navItems = [
     { name: 'Home', href: '/' },
@@ -40,7 +42,7 @@ export default function Header() {
             <Globe className="h-5 w-5" />
             <span className="sr-only">Language/Region</span>
           </Button>
-          <Button>Get Started</Button>
+          <Button onClick={() => setIsOpen(true)}>Get Started</Button>
         </div>
 
         <div className="md:hidden">
@@ -76,7 +78,7 @@ export default function Header() {
                     <Globe className="h-5 w-5 mr-2" />
                     Language/Region
                   </Button>
-                  <Button className="w-full">Get Started</Button>
+                  <Button className="w-full" onClick={() => { setIsOpen(true); setIsMenuOpen(false); }}>Get Started</Button>
                 </div>
               </div>
             </SheetContent>

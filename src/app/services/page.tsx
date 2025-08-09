@@ -9,6 +9,7 @@ import Image from 'next/image';
 import StorySection from '@/components/landing/story-section';
 import { useEffect, useRef, useState } from 'react';
 import { cn } from '@/lib/utils';
+import { useContactModal } from '@/context/contact-modal-context';
 
 const AnimatedSection = ({ children, className }: { children: React.ReactNode, className?: string }) => {
     const ref = useRef<HTMLDivElement>(null);
@@ -54,6 +55,7 @@ const AnimatedSection = ({ children, className }: { children: React.ReactNode, c
 
 
 export default function ServicesPage() {
+  const { setIsOpen } = useContactModal();
   const services = [
     {
       title: 'Surcharging Program',
@@ -224,7 +226,7 @@ export default function ServicesPage() {
                                             </li>
                                         ))}
                                     </ul>
-                                <Button className="w-full mt-auto group">
+                                <Button className="w-full mt-auto group" onClick={() => setIsOpen(true)}>
                                         Learn More
                                         <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
                                     </Button>
@@ -310,7 +312,7 @@ export default function ServicesPage() {
                             <p className="mt-6 max-w-3xl mx-auto text-primary-foreground/70">
                             We're fighting for fair fees, transparent pricing, and merchant empowerment coast to coast.
                             </p>
-                            <Button variant="secondary" size="lg" className="mt-8 group">
+                            <Button variant="secondary" size="lg" className="mt-8 group" onClick={() => setIsOpen(true)}>
                                 Get in Touch
                                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
                             </Button>

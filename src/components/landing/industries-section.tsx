@@ -1,9 +1,12 @@
+'use client';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { useContactModal } from '@/context/contact-modal-context';
 
 export default function IndustriesSection() {
+  const { setIsOpen } = useContactModal();
   const industries = [
     {
       image: {
@@ -79,7 +82,7 @@ export default function IndustriesSection() {
           ))}
         </div>
         <div className="text-center mt-16">
-            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group">
+            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group" onClick={() => setIsOpen(true)}>
                 Explore Our Solutions
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>

@@ -1,8 +1,11 @@
+'use client';
 import { Button } from '@/components/ui/button';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
+import { useContactModal } from '@/context/contact-modal-context';
 
 export default function HeroSection() {
+  const { setIsOpen } = useContactModal();
   const benefits = [
     'Free hardware and setup',
     'No upfront costs, no monthly fees',
@@ -28,9 +31,8 @@ export default function HeroSection() {
         <div className="grid md:grid-cols-2 items-center gap-12">
             <div className="space-y-8">
             <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary-foreground">
-                Your payments. Your power.
-                <br />
-                Your freedom.
+                Your Payments.Your Power.
+                Your Freedom.
             </h1>
             
             <ul className="space-y-3">
@@ -42,7 +44,7 @@ export default function HeroSection() {
                 ))}
             </ul>
 
-            <Button size="lg" variant="secondary" className="w-full sm:w-auto shadow-lg hover:shadow-xl transition-shadow group">
+            <Button size="lg" variant="secondary" className="w-full sm:w-auto shadow-lg hover:shadow-xl transition-shadow group" onClick={() => setIsOpen(true)}>
                 I'm Interested <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
             </div>

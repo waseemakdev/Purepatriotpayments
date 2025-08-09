@@ -51,11 +51,11 @@ export default function Home() {
             <ValuePropositionsSection />
           </div>
         </AnimatedSection>
-        <AnimatedSection>
+        {/* <AnimatedSection>
           <div className="px-4 md:px-6 lg:px-8">
             <CtaSection />
           </div>
-        </AnimatedSection>
+        </AnimatedSection> */}
         <AnimatedSection>
           <div className="px-4 md:px-6 lg:px-8">
             <ComparisonSection />

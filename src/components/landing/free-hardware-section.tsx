@@ -1,8 +1,11 @@
+'use client';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { useContactModal } from '@/context/contact-modal-context';
 
 export default function FreeHardwareSection() {
+  const { setIsOpen } = useContactModal();
   return (
     <section id="free-hardware" className="py-20 md:py-32 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
@@ -24,7 +27,7 @@ export default function FreeHardwareSection() {
             <p className="text-lg text-muted-foreground">
               Forget about expensive terminals or hidden monthly charges. PurePatriotPayments provides all merchants with state-of-the-art payment hardware at zero cost. Our commitment is to support your business with top-tier technology and transparent pricing, free from unnecessary fees or contracts. Get up and running fast with easy installation and 24/7 support, so you can focus on what matters most: serving your customers and growing your business.
             </p>
-            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group">
+            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group" onClick={() => setIsOpen(true)}>
                 Explore More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
