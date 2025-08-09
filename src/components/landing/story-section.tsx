@@ -8,15 +8,17 @@ export default function StorySection() {
       <div className="container mx-auto px-4 md:px-6">
         <Card className="bg-primary text-primary-foreground border-none shadow-2xl overflow-hidden">
           <div className="grid md:grid-cols-2 items-center">
-            <div className="relative h-80 md:h-[500px] w-full">
-              <Image
-                src="/EJ profile.jpg"
-                alt="Founder of Pure Patriot Payments"
-                layout="fill"
-                objectFit="cover"
-                objectPosition="center"
-                data-ai-hint="business founder portrait"
-              />
+            <div className="p-8 md:p-12 flex justify-center items-center">
+              <div className="relative h-64 w-64 md:h-80 md:w-80">
+                <Image
+                  src="/EJ profile.jpg"
+                  alt="Founder of Pure Patriot Payments"
+                  layout="fill"
+                  objectFit="cover"
+                  className="rounded-xl shadow-2xl"
+                  data-ai-hint="business founder portrait"
+                />
+              </div>
             </div>
             <div className="p-8 md:p-16 space-y-6">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">
