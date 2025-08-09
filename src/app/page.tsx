@@ -14,6 +14,7 @@ import EliminateFeesSection from '@/components/landing/eliminate-fees-section';
 import SameDayFundingSection from '@/components/landing/same-day-funding-section';
 import FreeHardwareSection from '@/components/landing/free-hardware-section';
 import AnimatedSection from '@/components/animated-section';
+import IndustriesSection from '@/components/landing/industries-section';
 
 export default function Home() {
   return (
@@ -25,6 +26,9 @@ export default function Home() {
         </AnimatedSection>
         <AnimatedSection>
           <StatisticsSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <IndustriesSection />
         </AnimatedSection>
         <AnimatedSection>
           <ProcessSection />
