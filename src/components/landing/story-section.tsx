@@ -25,15 +25,10 @@ export default function StorySection() {
                 "I built Pure Patriot Payments because I've seen how the payment processing system is rigged, against businesses, against honesty, against American values."
               </blockquote>
               <div className="flex items-center gap-4 pt-4">
-                 <div className="relative h-16 w-16 rounded-full overflow-hidden">
-                    <Image
-                        src="/EJ profile.jpg"
-                        alt="Founder"
-                        layout="fill"
-                        objectFit="cover"
-                        data-ai-hint="portrait man"
-                    />
-                </div>
+                 <Avatar className="h-20 w-20">
+                    <AvatarImage src="/EJ circle avatar.jpg" alt="E.J. Ridings" />
+                    <AvatarFallback>ER</AvatarFallback>
+                </Avatar>
                 <div>
                   <p className="font-bold text-lg">E.J. Ridings</p>
                   <p className="text-primary-foreground/70">Entrepreneur. American Patriot. Freedom-driven innovator. A veteran of Wall Street, Main Street, and the front lines of fintech reform. Former chairman and CEO Trump Mordgage.</p>
