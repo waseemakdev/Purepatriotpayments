@@ -7,7 +7,7 @@ export default function ValuePropositionsSection() {
   const propositions = [
     {
       image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1683313107043-283d0319a11e?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Eliminate Processing Fees',
         'data-ai-hint': 'no fees'
       },
@@ -16,7 +16,7 @@ export default function ValuePropositionsSection() {
     },
     {
       image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1430276084627-789fe55a6da0?q=80&w=873&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Fast, Same-Day Funding',
         'data-ai-hint': 'fast money'
       },
@@ -25,7 +25,7 @@ export default function ValuePropositionsSection() {
     },
     {
       image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1540397532829-4b673cc67603?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Free Hardware, No Monthly Fees',
         'data-ai-hint': 'payment terminal'
       },

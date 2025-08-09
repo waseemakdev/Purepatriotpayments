@@ -6,63 +6,62 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { Card } from '@/components/ui/card';
-import { Check, X } from 'lucide-react';
+import { Card, CardContent } from '@/components/ui/card';
+import { CheckCircle, XCircle } from 'lucide-react';
 
 export default function ComparisonSection() {
     const comparisonData = [
-    { feature: 'Monthly Fees', traditional: '$50–$150', patriot: '$0' },
-    { feature: 'Equipment Lease', traditional: 'Often $500–$1,000', patriot: '100% Free Hardware' },
-    { feature: 'Hidden Fees', traditional: 'Buried in statements', patriot: 'Zero Hidden Fees' },
-    { feature: 'Long Contracts', traditional: '2–3 years + auto-renewal', patriot: 'No Contracts, Cancel Anytime' },
-    { feature: 'Generic Support', traditional: 'Offshore call centers', patriot: 'Live U.S. Based Advisors' },
-    { feature: 'You Pay Swipe Fees', traditional: '2%–4% on every sale', patriot: 'You Keep 100% of Your Revenue' },
-    { feature: 'No Legal Guidance', traditional: "You're on your own", patriot: 'Fully Compliant Setup + Free Signage' },
+    { feature: 'Monthly Fees', patriot: '$0', traditional: '$50–$150' },
+    { feature: 'Equipment Lease', patriot: '100% Free Hardware', traditional: 'Often $500–$1,000' },
+    { feature: 'Hidden Fees', patriot: 'Zero Hidden Fees', traditional: 'Buried in statements' },
+    { feature: 'Long Contracts', patriot: 'No Contracts, Cancel Anytime', traditional: '2–3 years + auto-renewal' },
+    { feature: 'Generic Support', patriot: 'Live U.S. Based Advisors', traditional: 'Offshore call centers' },
+    { feature: 'Swipe Fees', patriot: 'You Keep 100% of Revenue', traditional: 'You Pay 2%–4%' },
+    { feature: 'Legal Guidance', patriot: 'Fully Compliant Setup', traditional: "You're on your own" },
   ];
 
-  const PositiveCell = ({ text }: { text: string }) => (
-    <div className="flex justify-center items-center gap-2 text-primary">
-      <Check className="h-5 w-5 text-green-500" />
-      <span>{text}</span>
-    </div>
-  );
-  
-  const NegativeCell = ({ text }: { text: string }) => (
-    <div className="flex justify-center items-center gap-2 text-muted-foreground">
-       <X className="h-5 w-5 text-red-500" />
-      <span className="line-through">{text}</span>
-    </div>
-  );
-
   return (
-    <section id="comparison" className="py-20 md:py-32">
+    <section id="comparison" className="py-20 md:py-32 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
-            Why Merchants Choose Us
+            The Pure Patriot Advantage
           </h2>
+          <p className="mt-4 text-lg text-muted-foreground">
+            See how we stack up against the old way of doing things. The difference is clear.
+          </p>
         </div>
 
-        <Card className="mt-12 overflow-hidden shadow-xl">
+        <Card className="mt-12 overflow-hidden shadow-2xl border-none">
+          <div className="grid grid-cols-3">
+            <div className="col-span-1 bg-muted/30 p-6 font-bold text-primary flex items-center">
+              Feature
+            </div>
+            <div className="col-span-1 bg-primary/90 text-primary-foreground p-6 text-center font-bold">
+              Pure Patriot
+            </div>
+             <div className="col-span-1 bg-muted/60 text-muted-foreground p-6 text-center font-bold">
+              Traditional Processors
+            </div>
+          </div>
           <Table className="text-base">
-            <TableHeader className="bg-muted/50">
-              <TableRow>
-                <TableHead className="w-1/3 font-bold text-primary pl-6">Feature</TableHead>
-                <TableHead className="text-center font-bold text-primary">Pure Patriot</TableHead>
-                <TableHead className="text-center font-bold text-muted-foreground">Traditional Processors</TableHead>
-              </TableRow>
-            </TableHeader>
             <TableBody>
-              {comparisonData.map((item) => (
-                <TableRow key={item.feature} className="hover:bg-accent/10">
-                  <TableCell className="font-medium pl-6">
+              {comparisonData.map((item, index) => (
+                <TableRow key={item.feature} className={`border-0 ${index % 2 === 0 ? 'bg-background' : 'bg-muted/30'} hover:bg-accent/20`}>
+                  <TableCell className="w-1/3 font-medium text-foreground py-5 px-6">
                     {item.feature}
                   </TableCell>
-                  <TableCell className="text-center">
-                    <span className="text-primary font-medium">{item.patriot}</span>
+                  <TableCell className="w-1/3 text-center py-5 px-6">
+                    <div className="flex items-center justify-center gap-2 text-green-600">
+                        <CheckCircle className="h-5 w-5" />
+                        <span className="font-medium">{item.patriot}</span>
+                    </div>
                   </TableCell>
-                  <TableCell className="text-center">
-                     <span className="text-muted-foreground line-through">{item.traditional}</span>
+                  <TableCell className="w-1/3 text-center py-5 px-6">
+                     <div className="flex items-center justify-center gap-2 text-red-600">
+                        <XCircle className="h-5 w-5" />
+                        <span className="font-medium text-muted-foreground">{item.traditional}</span>
+                    </div>
                   </TableCell>
                 </TableRow>
               ))}
