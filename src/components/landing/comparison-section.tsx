@@ -8,6 +8,7 @@ import {
 } from '@/components/ui/table';
 import { Card, CardContent } from '@/components/ui/card';
 import { CheckCircle, XCircle } from 'lucide-react';
+import Image from 'next/image';
 
 export default function ComparisonSection() {
     const comparisonData = [
@@ -21,8 +22,19 @@ export default function ComparisonSection() {
   ];
 
   return (
-    <section id="comparison" className="py-20 md:py-32 bg-card/50">
-      <div className="container mx-auto px-4 md:px-6">
+    <section id="comparison" className="relative py-20 md:py-32">
+       <div className="absolute inset-0">
+        <Image
+          src="https://plus.unsplash.com/premium_photo-1677529496896-fa961d805d8f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Abstract background"
+          layout="fill"
+          objectFit="cover"
+          className="opacity-20"
+          data-ai-hint="abstract background"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background" />
+      </div>
+      <div className="relative container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">
             The Pure Patriot Advantage
@@ -32,7 +44,7 @@ export default function ComparisonSection() {
           </p>
         </div>
 
-        <Card className="mt-12 overflow-hidden shadow-2xl border-none">
+        <Card className="mt-12 overflow-hidden shadow-2xl border-none bg-transparent">
           <div className="grid grid-cols-3">
             <div className="col-span-1 bg-muted/30 p-6 font-bold text-primary flex items-center">
               Feature
@@ -47,7 +59,7 @@ export default function ComparisonSection() {
           <Table className="text-base">
             <TableBody>
               {comparisonData.map((item, index) => (
-                <TableRow key={item.feature} className={`border-0 ${index % 2 === 0 ? 'bg-background' : 'bg-muted/30'} hover:bg-accent/20`}>
+                <TableRow key={item.feature} className={`border-0 ${index % 2 === 0 ? 'bg-background/80' : 'bg-muted/50'} hover:bg-accent/20`}>
                   <TableCell className="w-1/3 font-medium text-foreground py-5 px-6">
                     {item.feature}
                   </TableCell>
