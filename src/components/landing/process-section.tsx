@@ -1,41 +1,25 @@
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-import Image from 'next/image';
+import { FileText, MessageSquare, HardDrive, Zap } from 'lucide-react';
 
 export default function ProcessSection() {
   const steps = [
     {
-      image: {
-        src: 'https://placehold.co/600x400.png',
-        alt: 'Apply Online',
-        'data-ai-hint': 'online application'
-      },
+      icon: <FileText className="h-12 w-12 text-primary" />,
       title: 'Step 1: Apply Online',
       description: 'Fill the 60-second interest form - no credit check, no obligation.',
     },
     {
-      image: {
-        src: 'https://placehold.co/600x400.png',
-        alt: 'Talk to a Patriot',
-        'data-ai-hint': 'customer support'
-      },
+      icon: <MessageSquare className="h-12 w-12 text-primary" />,
       title: 'Step 2: Talk to a Patriot',
       description: 'A PurePatriotPayments advisor will explain the process and answer your questions.',
     },
     {
-      image: {
-        src: 'https://placehold.co/600x400.png',
-        alt: 'Get Free Hardware',
-        'data-ai-hint': 'payment terminal'
-      },
+      icon: <HardDrive className="h-12 w-12 text-primary" />,
       title: 'Step 3: Get Free Hardware',
       description: 'We ship the hardware and signage, 100% free. No setup fees. Fully compliant.',
     },
     {
-      image: {
-        src: 'https://placehold.co/600x400.png',
-        alt: 'Start Saving Instantly',
-        'data-ai-hint': 'money savings'
-      },
+      icon: <Zap className="h-12 w-12 text-primary" />,
       title: 'Step 4: Start Saving Instantly',
       description: 'You keep 100% of your revenue. Enjoy same day processing and 24/7 Support.',
     },
@@ -56,19 +40,11 @@ export default function ProcessSection() {
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {steps.map((step, index) => (
             <Card key={index} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
-              <CardHeader className="items-center p-0">
-                 <div className="relative h-48 w-full">
-                    <Image
-                        src={step.image.src}
-                        alt={step.image.alt}
-                        layout="fill"
-                        objectFit="cover"
-                        data-ai-hint={step.image['data-ai-hint']}
-                    />
+              <CardHeader className="items-center p-6">
+                 <div className="bg-accent/10 p-4 rounded-full mb-4">
+                    {step.icon}
                 </div>
-                <div className="p-6">
-                  <CardTitle className="font-headline text-xl text-primary">{step.title}</CardTitle>
-                </div>
+                <CardTitle className="font-headline text-xl text-primary">{step.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-6 pt-0">
                 <CardDescription className="text-base">
