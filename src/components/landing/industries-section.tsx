@@ -23,7 +23,7 @@ export default function IndustriesSection() {
     },
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://plus.unsplash.com/premium_photo-1676998428425-9dc09b0b6246?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Automobile',
           'data-ai-hint': 'car repair'
       },
