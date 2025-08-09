@@ -30,7 +30,7 @@ export default function Header() {
         <nav className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
             <Button variant="ghost" key={item.name} asChild>
-              <a href={item.href} className="text-foreground/80 hover:text-foreground transition-colors font-medium">
+              <a href={item.href} className="text-foreground/80 transition-colors font-medium">
                 {item.name}
               </a>
             </Button>

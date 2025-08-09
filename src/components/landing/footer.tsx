@@ -23,7 +23,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="col-span-1 md:col-span-1 space-y-4">
                <a href="#" className="flex items-center gap-2">
-                  <Image src="/high-resolutio-logo.jpg" alt="TruLeap Payments Logo" width={180} height={50} className="brightness-0 invert"/>
+                  <Image src="/Purepatriotpayment logo.png" alt="TruLeap Payments Logo" width={180} height={50} className="brightness-0 invert"/>
                 </a>
                  <div className="flex items-center gap-2">
                     {socialLinks.map((social) => (
