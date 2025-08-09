@@ -15,7 +15,7 @@ export default function HeroSection() {
     <section id="hero" className="relative bg-background text-white">
       <div className="absolute inset-0">
         <Image
-          src="https://placehold.co/1920x1080.png"
+          src="https://images.unsplash.com/photo-1556741568-055d848f8bfd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
           alt="Abstract background"
           layout="fill"
           objectFit="cover"
@@ -48,7 +48,7 @@ export default function HeroSection() {
             </div>
             <div className="relative h-80 md:h-[400px] w-full">
                 <Image
-                src="https://placehold.co/600x400.png"
+                src="https://images.unsplash.com/photo-1556741568-055d848f8bfd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                 alt="Built for merchants, trusted by America"
                 layout="fill"
                 objectFit="cover"
