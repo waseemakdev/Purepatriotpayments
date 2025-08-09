@@ -22,40 +22,64 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <AnimatedSection>
-          <HeroSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <HeroSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <StatisticsSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <StatisticsSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <IndustriesSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <IndustriesSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <ProcessSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <ProcessSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <StorySection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <StorySection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <ValuePropositionsSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <ValuePropositionsSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <CtaSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <CtaSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <ComparisonSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <ComparisonSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <TrustedBySection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <TrustedBySection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <EliminateFeesSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <EliminateFeesSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <SameDayFundingSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <SameDayFundingSection />
+          </div>
         </AnimatedSection>
         <AnimatedSection>
-          <FreeHardwareSection />
+          <div className="px-4 md:px-6 lg:px-8">
+            <FreeHardwareSection />
+          </div>
         </AnimatedSection>
       </main>
       <Footer />
