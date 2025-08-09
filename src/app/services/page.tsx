@@ -95,17 +95,29 @@ export default function ServicesPage() {
 
   const benefits = [
     {
-      icon: <ShieldCheck className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Fee Elimination',
+          'data-ai-hint': 'secure payment'
+      },
       title: 'Fee Elimination',
       description: 'Legally pass credit card processing costs to customers using compliant models.',
     },
     {
-      icon: <Zap className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Rapid Funding',
+          'data-ai-hint': 'fast money'
+      },
       title: 'Rapid Funding',
       description: 'Receive your money same day. No more cash flow gaps.',
     },
     {
-      icon: <Terminal className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Free Hardware',
+          'data-ai-hint': 'payment terminal'
+      },
       title: 'Free Hardware',
       description: 'Get enterprise-grade terminals shipped free plug-and-play setup. 24/7 support.',
     },
@@ -113,17 +125,29 @@ export default function ServicesPage() {
 
   const values = [
     {
-      icon: <Feather className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Freedom',
+          'data-ai-hint': 'financial freedom'
+      },
       title: 'Freedom',
       description: 'Your revenue, your rules. No fees, no limits.',
     },
     {
-      icon: <Shield className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Integrity',
+          'data-ai-hint': 'trust integrity'
+      },
       title: 'Integrity',
       description: 'Profit protection with ironclad compliance.',
     },
     {
-      icon: <Users className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Community',
+          'data-ai-hint': 'local business'
+      },
       title: 'Community',
       description: 'Lifting local business. Your growth is our mission.',
     },
@@ -218,8 +242,14 @@ export default function ServicesPage() {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
                         {benefits.map((benefit) => (
                             <div key={benefit.title} className="flex flex-col items-center">
-                                <div className="p-4 bg-accent/20 rounded-full mb-4">
-                                    {benefit.icon}
+                                <div className="relative h-40 w-full mb-4 rounded-lg overflow-hidden">
+                                    <Image
+                                        src={benefit.image.src}
+                                        alt={benefit.image.alt}
+                                        layout="fill"
+                                        objectFit="cover"
+                                        data-ai-hint={benefit.image['data-ai-hint']}
+                                    />
                                 </div>
                                 <h3 className="font-headline text-2xl font-bold text-primary">{benefit.title}</h3>
                                 <p className="mt-2 text-muted-foreground">{benefit.description}</p>
@@ -242,14 +272,22 @@ export default function ServicesPage() {
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {values.map((value) => (
-                            <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-                                <CardHeader className="items-center">
-                                    <div className="p-4 bg-accent/10 rounded-full mb-4">
-                                        {value.icon}
+                            <Card key={value.title} className="text-center border-t-4 border-accent shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
+                                <CardHeader className="items-center p-0">
+                                    <div className="relative h-48 w-full">
+                                        <Image
+                                          src={value.image.src}
+                                          alt={value.image.alt}
+                                          layout='fill'
+                                          objectFit='cover'
+                                          data-ai-hint={value.image['data-ai-hint']}
+                                        />
                                     </div>
-                                    <CardTitle className="font-headline text-2xl text-primary">{value.title}</CardTitle>
+                                    <div className="p-6">
+                                      <CardTitle className="font-headline text-2xl text-primary">{value.title}</CardTitle>
+                                    </div>
                                 </CardHeader>
-                                <CardContent>
+                                <CardContent className="p-6 pt-0">
                                     <p className="text-muted-foreground">{value.description}</p>
                                 </CardContent>
                             </Card>

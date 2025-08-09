@@ -1,31 +1,43 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ShoppingCart, Utensils, Car, Store } from 'lucide-react';
+import Image from 'next/image';
 
 export default function IndustriesSection() {
   const industries = [
     {
-      icon: <ShoppingCart className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Ecommerce',
+          'data-ai-hint': 'online shopping'
+      },
       title: 'Ecommerce',
       tagline: 'Seamless online payments to scale your digital business.',
-      dataAiHint: 'online shopping cart'
     },
     {
-      icon: <Utensils className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Restaurant',
+          'data-ai-hint': 'restaurant interior'
+      },
       title: 'Restaurant',
       tagline: 'Faster checkouts for happier customers and busier tables.',
-      dataAiHint: 'restaurant kitchen'
     },
     {
-      icon: <Car className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Automobile',
+          'data-ai-hint': 'car repair'
+      },
       title: 'Automobile',
       tagline: 'Flexible payment solutions for sales, service, and parts.',
-      dataAiHint: 'car dealership'
     },
     {
-      icon: <Store className="h-10 w-10 text-primary" />,
+      image: {
+          src: 'https://placehold.co/600x400.png',
+          alt: 'Retail',
+          'data-ai-hint': 'retail store'
+      },
       title: 'Retail',
       tagline: 'Powering in-store and online sales with reliable terminals.',
-      dataAiHint: 'retail store interior'
     },
   ];
 
@@ -44,13 +56,21 @@ export default function IndustriesSection() {
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {industries.map((industry) => (
             <Card key={industry.title} className="text-center shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden group bg-background">
-               <CardHeader className="items-center pt-8">
-                <div className="p-4 bg-accent/20 rounded-full mb-4 transition-colors duration-300 group-hover:bg-accent">
-                  {industry.icon}
-                </div>
-                <CardTitle className="font-headline text-2xl text-primary">{industry.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="px-6 pb-8">
+               <CardHeader className="p-0">
+                    <div className="relative h-48 w-full">
+                        <Image
+                           src={industry.image.src}
+                           alt={industry.image.alt}
+                           layout="fill"
+                           objectFit="cover"
+                           data-ai-hint={industry.image['data-ai-hint']}
+                        />
+                    </div>
+                    <div className="p-6">
+                        <CardTitle className="font-headline text-2xl text-primary">{industry.title}</CardTitle>
+                    </div>
+                </CardHeader>
+              <CardContent className="px-6 pb-8 pt-0">
                 <p className="text-muted-foreground">{industry.tagline}</p>
               </CardContent>
             </Card>

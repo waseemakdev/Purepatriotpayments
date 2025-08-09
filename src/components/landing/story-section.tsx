@@ -10,7 +10,7 @@ export default function StorySection() {
           <div className="grid md:grid-cols-2 items-center">
             <div className="relative h-80 md:h-full w-full min-h-[300px]">
               <Image
-                src="https://placehold.co/600/800"
+                src="https://placehold.co/600x800.png"
                 alt="Founder of Pure Patriot Payments"
                 layout="fill"
                 objectFit="cover"
@@ -25,10 +25,15 @@ export default function StorySection() {
                 "I built Pure Patriot Payments because I've seen how the payment processing system is rigged, against businesses, against honesty, against American values."
               </blockquote>
               <div className="flex items-center gap-4 pt-4">
-                <Avatar className="h-16 w-16">
-                  <AvatarImage src="https://placehold.co/100x100" alt="Founder" />
-                  <AvatarFallback>JD</AvatarFallback>
-                </Avatar>
+                 <div className="relative h-16 w-16 rounded-full overflow-hidden">
+                    <Image
+                        src="https://placehold.co/100x100.png"
+                        alt="Founder"
+                        layout="fill"
+                        objectFit="cover"
+                        data-ai-hint="portrait man"
+                    />
+                </div>
                 <div>
                   <p className="font-bold text-lg">John Doe</p>
                   <p className="text-primary-foreground/70">Founder & CEO, Pure Patriot Payments</p>
