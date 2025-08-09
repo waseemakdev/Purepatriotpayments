@@ -19,7 +19,7 @@ export default function StorySection() {
             </div>
             <div className="p-8 md:p-12 space-y-6">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">
-                A Message from Our Founder
+                Our Mission
               </h2>
               <blockquote className="text-lg text-primary-foreground/80 border-l-4 border-accent pl-4">
                 "I built Pure Patriot Payments because I've seen how the payment processing system is rigged, against businesses, against honesty, against American values."
