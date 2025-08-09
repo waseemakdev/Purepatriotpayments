@@ -1,5 +1,7 @@
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import Image from 'next/image';
+import { Button } from '@/components/ui/button';
+import { ArrowRight } from 'lucide-react';
 
 export default function ValuePropositionsSection() {
   const propositions = [
@@ -64,6 +66,12 @@ export default function ValuePropositionsSection() {
               </CardContent>
             </Card>
           ))}
+        </div>
+        <div className="text-center mt-16">
+            <Button size="lg" className="shadow-lg hover:shadow-xl transition-shadow group">
+                Get Started Today
+                <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
+            </Button>
         </div>
       </div>
     </section>
