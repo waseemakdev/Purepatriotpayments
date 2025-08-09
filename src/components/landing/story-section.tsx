@@ -8,7 +8,7 @@ export default function StorySection() {
       <div className="container mx-auto px-4 md:px-6">
         <Card className="bg-primary text-primary-foreground border-none shadow-2xl overflow-hidden">
           <div className="grid md:grid-cols-3 items-center">
-            <div className="md:col-span-1 relative h-64 md:h-80 w-full">
+            <div className="md:col-span-1 relative h-80 md:h-[500px] w-full">
               <Image
                 src="https://placehold.co/400x600.png"
                 alt="Founder of Pure Patriot Payments"
