@@ -12,6 +12,7 @@ import { useEffect, useRef, useState } from 'react';
 import { cn } from '@/lib/utils';
 import { useContactModal } from '@/context/contact-modal-context';
 import ComparisonSection from '@/components/landing/comparison-section';
+import ReviewsSection from '@/components/landing/reviews-section';
 
 const AnimatedSection = ({ children, className }: { children: React.ReactNode, className?: string }) => {
     const ref = useRef<HTMLDivElement>(null);
@@ -69,7 +70,7 @@ export default function ServicesPage() {
         'Dual Pricing - Show both cash and card prices',
       ],
       image: {
-        src: 'https://images.unsplash.com/photo-1579621970795-87f9436ed76d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        src: 'https://plus.unsplash.com/premium_photo-1661757505824-69b1816836bd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Fee Elimination Solutions',
         'data-ai-hint': 'zero fees'
       }
@@ -80,7 +81,7 @@ export default function ServicesPage() {
       description: 'With PurePatriotPayments, merchants never have to worry about cash flow delays. Our platform ensures that your funds are deposited into your account the very same day.',
       features: [],
        image: {
-        src: 'https://images.unsplash.com/photo-1642543348745-03b1219c3664?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        src: 'https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Same-Day Funding',
         'data-ai-hint': 'fast money'
       }
@@ -91,7 +92,7 @@ export default function ServicesPage() {
       description: 'PurePatriotPayments provides all merchants with state-of-the-art payment hardware at zero cost.',
       features: [],
        image: {
-        src: 'https://images.unsplash.com/photo-1587410190392-db4c64391384?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        src: 'https://images.unsplash.com/photo-1715635845732-b52d2f408a40?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Free Hardware & Equipment',
         'data-ai-hint': 'payment terminal'
       }
@@ -112,7 +113,7 @@ export default function ServicesPage() {
   const benefits = [
     {
       image: {
-          src: 'https://images.unsplash.com/photo-1554224155-16954405a255?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+          src: 'https://images.unsplash.com/photo-1556741533-974f8e62a92d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Fee Elimination',
           'data-ai-hint': 'secure payment'
       },
@@ -121,7 +122,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://images.unsplash.com/photo-1631213455242-19e49339e38f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+          src: 'https://images.unsplash.com/photo-1630673265211-8f8aca42fd5e?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Rapid Funding',
           'data-ai-hint': 'fast money'
       },
@@ -130,7 +131,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://images.unsplash.com/photo-1583523738401-a49e2e6b2078?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+          src: 'https://images.unsplash.com/photo-1556745753-b2904692b3cd?q=80&w=773&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Free Hardware',
           'data-ai-hint': 'payment terminal'
       },
@@ -151,7 +152,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://images.unsplash.com/photo-1620714223084-86c9df242504?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+          src: 'https://plus.unsplash.com/premium_photo-1664304196771-39931e52e2b8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Integrity',
           'data-ai-hint': 'trust integrity'
       },
@@ -319,6 +320,7 @@ export default function ServicesPage() {
                 </div>
             </section>
         </AnimatedSection>
+        <ReviewsSection />
         <AnimatedSection>
             <section id="cta-services" className="py-20 md:py-24">
                 <div className="container mx-auto px-4 md:px-6">
@@ -346,5 +348,3 @@ export default function ServicesPage() {
       <Footer />
     </div>
   );
-
-    
