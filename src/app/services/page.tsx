@@ -173,14 +173,28 @@ export default function ServicesPage() {
       <Header />
       <main className="flex-1 bg-background pt-20">
         <AnimatedSection>
-            <section id="services-hero" className="py-20 md:py-32 text-center bg-card/50">
+            <section id="services-hero" className="py-20 md:py-32 bg-card/50">
                 <div className="container mx-auto px-4 md:px-6">
-                    <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
-                        Stop Paying Credit Card Processing Fees
-                    </h1>
-                    <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-                        Finally keep 100% of your revenue with America's only true zero-fee processing solution
-                    </p>
+                  <div className="grid md:grid-cols-2 items-center gap-12">
+                    <div className="space-y-6 text-center md:text-left">
+                        <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
+                            Solutions That Power Your Independence
+                        </h1>
+                        <p className="mt-4 text-lg md:text-xl text-muted-foreground">
+                            Discover how our suite of services can eliminate fees, accelerate your cash flow, and provide the freedom to grow your business on your terms.
+                        </p>
+                    </div>
+                     <div className="relative h-80 md:h-96 w-full">
+                        <Image
+                            src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Business owner using payment terminal"
+                            layout="fill"
+                            objectFit="cover"
+                            className="rounded-xl shadow-2xl"
+                            data-ai-hint="business payment solution"
+                        />
+                    </div>
+                  </div>
                 </div>
             </section>
         </AnimatedSection>
@@ -331,4 +345,5 @@ export default function ServicesPage() {
       <Footer />
     </div>
   );
-}
+
+    
