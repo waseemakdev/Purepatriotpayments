@@ -2,75 +2,14 @@
 import Header from '@/components/landing/header';
 import Footer from '@/components/landing/footer';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { ArrowRight, Calendar, User } from 'lucide-react';
 import Image from 'next/image';
 import AnimatedSection from '@/components/animated-section';
+import { blogPosts } from './posts';
+import Link from 'next/link';
 
 export default function BlogPage() {
-  const blogPosts = [
-    {
-      title: 'The Truth About Hidden Processing Fees',
-      description: 'Discover the hidden costs in your monthly statements and how you can fight back against predatory practices.',
-      author: 'Jane Doe',
-      date: 'October 26, 2023',
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Analyzing financial statements',
-      dataAiHint: 'finance analytics',
-      href: '#'
-    },
-    {
-      title: 'Surcharging vs. Cash Discount: Which is Right for You?',
-      description: 'A deep dive into two of the most popular ways to eliminate processing fees and which model best suits your business.',
-      author: 'John Smith',
-      date: 'October 22, 2023',
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Cash and credit card side-by-side',
-      dataAiHint: 'cash credit',
-      href: '#'
-    },
-    {
-      title: 'How Same-Day Funding Can Revolutionize Your Cash Flow',
-      description: 'Tired of waiting for your money? Learn how instant access to your funds can transform your business operations.',
-      author: 'Emily White',
-      date: 'October 19, 2023',
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Fast money transfer illustration',
-      dataAiHint: 'fast money',
-      href: '#'
-    },
-     {
-      title: 'Top 5 Features to Look For in a Payment Terminal',
-      description: 'From NFC capabilities to robust security, we break down what you need in a modern payment processing hardware.',
-      author: 'Michael Brown',
-      date: 'October 15, 2023',
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Modern payment terminal',
-      dataAiHint: 'payment terminal',
-      href: '#'
-    },
-    {
-      title: 'The Merchant Bill of Rights: What You Deserve from Your Processor',
-      description: 'We believe every merchant has the right to fair treatment, transparency, and support. See how your current provider stacks up.',
-      author: 'Sarah Green',
-      date: 'October 11, 2023',
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'A person holding a protest sign for merchant rights',
-      dataAiHint: 'protest sign',
-      href: '#'
-    },
-    {
-      title: 'Navigating PCI Compliance: A Guide for Small Businesses',
-      description: 'Compliance doesn\'t have to be complicated. Our simple guide helps you understand the essentials of PCI DSS.',
-      author: 'David Black',
-      date: 'October 07, 2023',
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'A shield icon representing security',
-      dataAiHint: 'security shield',
-      href: '#'
-    }
-  ];
-
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
@@ -94,7 +33,7 @@ export default function BlogPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {blogPosts.map((post) => (
                   <Card key={post.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
-                    <a href={post.href} className="block">
+                    <Link href={`/blog/${post.slug}`} className="block">
                       <div className="relative h-56 w-full">
                         <Image
                           src={post.imageUrl}
@@ -104,12 +43,12 @@ export default function BlogPage() {
                           data-ai-hint={post.dataAiHint}
                         />
                       </div>
-                    </a>
+                    </Link>
                     <div className="flex flex-col flex-grow">
                       <CardHeader>
-                        <a href={post.href} className="block">
+                        <Link href={`/blog/${post.slug}`} className="block">
                           <CardTitle className="font-headline text-xl text-primary hover:underline">{post.title}</CardTitle>
-                        </a>
+                        </Link>
                       </CardHeader>
                       <CardContent className="flex-grow">
                         <div className="flex items-center text-sm text-muted-foreground gap-4">
@@ -125,10 +64,10 @@ export default function BlogPage() {
                       </CardContent>
                       <CardFooter>
                          <Button asChild variant="link" className="p-0 group">
-                            <a href={post.href}>
+                            <Link href={`/blog/${post.slug}`}>
                                 Read More
                                 <ArrowRight className="h-4 w-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                            </a>
+                            </Link>
                          </Button>
                       </CardFooter>
                     </div>
