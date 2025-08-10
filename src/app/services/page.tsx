@@ -4,7 +4,7 @@ import Header from '@/components/landing/header';
 import Footer from '@/components/landing/footer';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Check, ArrowRight, ShieldCheck, Zap, Terminal, Feather, Shield, Users } from 'lucide-react';
+import { Check, ArrowRight, ShieldCheck, Zap, Terminal, Feather, Shield, Users, DollarSign, Clock, HardDrive, BookUser } from 'lucide-react';
 import Image from 'next/image';
 import StorySection from '@/components/landing/story-section';
 import { useEffect, useRef, useState } from 'react';
@@ -58,40 +58,32 @@ export default function ServicesPage() {
   const { setIsOpen } = useContactModal();
   const services = [
     {
-      title: 'Surcharging Program',
-      description: 'Eliminate up to 100% of your credit card processing fees by passing the cost to the customer.',
+      icon: <DollarSign className="h-8 w-8 text-primary" />,
+      title: 'Fee Elimination Solutions',
+      description: 'PurePatriotPayments empowers US merchants to completely eliminate credit card processing fees through innovative surcharging, cash discount, and dual pricing solutions.',
       features: [
-        'Fully compliant with all regulations',
-        'Automated fee calculation',
-        'Clear customer communication',
+        'Surcharging - Add fee to credit card transactions',
+        'Cash Discount - Discount for cash payments',
+        'Dual Pricing - Show both cash and card prices',
       ],
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Surcharging Program',
-      dataAiHint: 'payment surcharge'
     },
     {
-      title: 'Cash Discount Program',
-      description: 'Reward customers for paying with cash and reduce your processing costs.',
-      features: [
-        'Incentivizes cash payments',
-        'Reduces credit card usage',
-        'Simple to implement',
-      ],
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Cash Discount Program',
-      dataAiHint: 'cash discount'
+      icon: <Clock className="h-8 w-8 text-primary" />,
+      title: 'Same-Day Funding',
+      description: 'With PurePatriotPayments, merchants never have to worry about cash flow delays. Our platform ensures that your funds are deposited into your account the very same day.',
+      features: [],
     },
     {
-      title: 'Dual Pricing',
-      description: 'Display both cash and credit prices to give customers a clear choice.',
-      features: [
-        'Complete transparency for customers',
-        'Encourages cash transactions',
-        'Works with all major credit cards',
-      ],
-      imageUrl: 'https://placehold.co/600x400.png',
-      imageAlt: 'Dual Pricing',
-      dataAiHint: 'dual pricing'
+      icon: <HardDrive className="h-8 w-8 text-primary" />,
+      title: 'Free Hardware & Equipment',
+      description: 'PurePatriotPayments provides all merchants with state-of-the-art payment hardware at zero cost.',
+      features: [],
+    },
+    {
+      icon: <BookUser className="h-8 w-8 text-primary" />,
+      title: 'Compliance & Legal Support',
+      description: 'Our system is fully compliant with US regulations, so you can make the switch with confidence and peace of mind.',
+      features: [],
     },
   ];
 
@@ -201,26 +193,22 @@ export default function ServicesPage() {
                             We offer a range of solutions to help you eliminate processing fees and take control of your revenue.
                         </p>
                     </div>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         {services.map((service, index) => (
                              <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
-                                <div className="relative h-56 w-full">
-                                    <Image
-                                        src={service.imageUrl}
-                                        alt={service.imageAlt}
-                                        layout="fill"
-                                        objectFit="cover"
-                                        data-ai-hint={service.dataAiHint}
-                                    />
-                                </div>
                                 <CardHeader>
-                                    <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
-                                    <CardDescription>{service.description}</CardDescription>
+                                    <div className="flex items-center gap-4">
+                                        <div className="bg-accent/10 p-3 rounded-full">
+                                            {service.icon}
+                                        </div>
+                                        <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
+                                    </div>
+                                    <CardDescription className="pt-2">{service.description}</CardDescription>
                                 </CardHeader>
                                 <CardContent className="flex-grow flex flex-col justify-between">
                                 <ul className="space-y-3 mb-6">
                                         {service.features.map((feature) => (
-                                            <li key={feature} className="flex items-start gap-3">
+                                            <li key={feature} className="flex items-start gap-3 ml-4">
                                                 <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                                                 <span className="text-foreground/80">{feature}</span>
                                             </li>
