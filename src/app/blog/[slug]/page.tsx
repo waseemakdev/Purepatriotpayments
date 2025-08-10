@@ -33,7 +33,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                     alt={post.imageAlt}
                     layout="fill"
                     objectFit="cover"
-                    className="opacity-20"
+                    className="opacity-20 blur-md"
                     data-ai-hint={post.dataAiHint}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />

@@ -4,7 +4,7 @@ export const blogPosts = [
       slug: 'hidden-credit-card-processing-fees',
       title: 'Hidden Credit Card Processing Fees Every Business Owner Should Know',
       description: "Discover the hidden credit card processing fees costing your business thousands. Learn to identify and avoid unnecessary charges.",
-      author: 'Waseem Akram',
+      author: 'John Doe',
       date: 'November 5, 2023',
       imageUrl: 'https://images.unsplash.com/photo-1556740758-90de374c12ad?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA==',
       imageAlt: 'Business owner reviewing statements',
@@ -443,7 +443,7 @@ export const blogPosts = [
       description: "Long-term merchant services contracts trap businesses with hidden penalties. Learn how to avoid contract traps and find flexible alternatives.",
       author: 'Michael Brown',
       date: 'October 15, 2023',
-      imageUrl: 'https://images.unsplash.com/photo-1556742512-f1f335b7a372?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      imageUrl: 'https://images.unsplash.com/photo-1612103198005-b238154f4590?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       imageAlt: 'Business owner reviewing a contract',
       dataAiHint: 'signing contract',
        content: `
