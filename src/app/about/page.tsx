@@ -60,14 +60,28 @@ const AboutUsPage: React.FC = () => {
             <Header />
             <main className="flex-1 bg-background pt-20">
                 <AnimatedSection>
-                    <section id="about-hero" className="py-20 md:py-32 text-center bg-card/50">
+                    <section id="about-hero" className="py-20 md:py-32 bg-card/50">
                         <div className="container mx-auto px-4 md:px-6">
-                            <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
-                                About Pure Patriot Payments
-                            </h1>
-                            <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-                                We're not just a payment processor. We're a partner in your success, dedicated to American values of freedom, integrity, and community.
-                            </p>
+                            <div className="grid md:grid-cols-2 items-center gap-12">
+                                <div className="relative h-96 w-full">
+                                    <Image
+                                        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                        alt="Our Team"
+                                        layout="fill"
+                                        objectFit="cover"
+                                        className="rounded-xl shadow-2xl"
+                                        data-ai-hint="business team working"
+                                    />
+                                </div>
+                                <div className="space-y-6 text-center md:text-left">
+                                    <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary">
+                                       The Patriots Behind the Payments Revolution
+                                    </h1>
+                                    <p className="mt-4 text-lg md:text-xl text-muted-foreground">
+                                        We're not just a payment processor. We're a partner in your success, dedicated to American values of freedom, integrity, and community.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </section>
                 </AnimatedSection>
