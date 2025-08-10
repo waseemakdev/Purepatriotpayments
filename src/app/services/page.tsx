@@ -68,7 +68,7 @@ export default function ServicesPage() {
         'Dual Pricing - Show both cash and card prices',
       ],
       image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1579621970795-87f9436ed76d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Fee Elimination Solutions',
         'data-ai-hint': 'zero fees'
       }
@@ -79,7 +79,7 @@ export default function ServicesPage() {
       description: 'With PurePatriotPayments, merchants never have to worry about cash flow delays. Our platform ensures that your funds are deposited into your account the very same day.',
       features: [],
        image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1642543348745-03b1219c3664?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Same-Day Funding',
         'data-ai-hint': 'fast money'
       }
@@ -90,7 +90,7 @@ export default function ServicesPage() {
       description: 'PurePatriotPayments provides all merchants with state-of-the-art payment hardware at zero cost.',
       features: [],
        image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1587410190392-db4c64391384?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Free Hardware & Equipment',
         'data-ai-hint': 'payment terminal'
       }
@@ -101,7 +101,7 @@ export default function ServicesPage() {
       description: 'Our system is fully compliant with US regulations, so you can make the switch with confidence and peace of mind.',
       features: [],
        image: {
-        src: 'https://placehold.co/600x400.png',
+        src: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         alt: 'Compliance & Legal Support',
         'data-ai-hint': 'legal compliance'
       }
@@ -111,7 +111,7 @@ export default function ServicesPage() {
   const benefits = [
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1554224155-16954405a255?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Fee Elimination',
           'data-ai-hint': 'secure payment'
       },
@@ -120,7 +120,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1631213455242-19e49339e38f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Rapid Funding',
           'data-ai-hint': 'fast money'
       },
@@ -129,7 +129,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1583523738401-a49e2e6b2078?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Free Hardware',
           'data-ai-hint': 'payment terminal'
       },
@@ -141,7 +141,7 @@ export default function ServicesPage() {
   const values = [
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Freedom',
           'data-ai-hint': 'financial freedom'
       },
@@ -150,7 +150,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1620714223084-86c9df242504?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Integrity',
           'data-ai-hint': 'trust integrity'
       },
@@ -159,7 +159,7 @@ export default function ServicesPage() {
     },
     {
       image: {
-          src: 'https://placehold.co/600x400.png',
+          src: 'https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           alt: 'Community',
           'data-ai-hint': 'local business'
       },
