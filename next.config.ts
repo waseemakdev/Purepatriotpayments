@@ -18,13 +18,13 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'plus.unsplash.com',
+        hostname: 'images.unsplash.com',
         port: '',
         pathname: '/**',
       },
       {
         protocol: 'https',
-        hostname: 'images.unsplash.com',
+        hostname: 'plus.unsplash.com',
         port: '',
         pathname: '/**',
       },
@@ -33,3 +33,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+    
