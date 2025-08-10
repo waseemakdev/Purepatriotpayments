@@ -10,6 +10,7 @@ import StorySection from '@/components/landing/story-section';
 import { useEffect, useRef, useState } from 'react';
 import { cn } from '@/lib/utils';
 import { useContactModal } from '@/context/contact-modal-context';
+import ComparisonSection from '@/components/landing/comparison-section';
 
 const AnimatedSection = ({ children, className }: { children: React.ReactNode, className?: string }) => {
     const ref = useRef<HTMLDivElement>(null);
@@ -185,21 +186,7 @@ export default function ServicesPage() {
         </AnimatedSection>
 
         <AnimatedSection>
-            <section className="py-10">
-                 <div className="container mx-auto px-4 md:px-6">
-                    <Card className="shadow-2xl overflow-hidden">
-                        <div className="relative h-96 w-full">
-                            <Image 
-                                src="https://placehold.co/1200x400.png"
-                                alt="Zero-fee processing solution"
-                                layout="fill"
-                                objectFit="cover"
-                                data-ai-hint="payment freedom"
-                            />
-                        </div>
-                    </Card>
-                 </div>
-            </section>
+          <ComparisonSection />
         </AnimatedSection>
 
         <AnimatedSection>
