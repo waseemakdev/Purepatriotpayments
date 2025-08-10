@@ -91,11 +91,11 @@ export default function BlogPage() {
         <AnimatedSection>
           <section id="blog-posts" className="py-20 md:py-24">
             <div className="container mx-auto px-4 md:px-6">
-              <div className="flex flex-col gap-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {blogPosts.map((post) => (
-                  <Card key={post.title} className="flex flex-col md:flex-row shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
-                    <a href={post.href} className="md:w-1/3 block">
-                      <div className="relative h-56 md:h-full w-full">
+                  <Card key={post.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
+                    <a href={post.href} className="block">
+                      <div className="relative h-56 w-full">
                         <Image
                           src={post.imageUrl}
                           alt={post.imageAlt}
@@ -105,12 +105,11 @@ export default function BlogPage() {
                         />
                       </div>
                     </a>
-                    <div className="md:w-2/3 flex flex-col">
+                    <div className="flex flex-col flex-grow">
                       <CardHeader>
                         <a href={post.href} className="block">
-                          <CardTitle className="font-headline text-2xl text-primary hover:underline">{post.title}</CardTitle>
+                          <CardTitle className="font-headline text-xl text-primary hover:underline">{post.title}</CardTitle>
                         </a>
-                        <CardDescription className="pt-2">{post.description}</CardDescription>
                       </CardHeader>
                       <CardContent className="flex-grow">
                         <div className="flex items-center text-sm text-muted-foreground gap-4">
