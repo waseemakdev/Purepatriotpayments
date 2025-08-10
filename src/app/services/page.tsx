@@ -66,24 +66,44 @@ export default function ServicesPage() {
         'Cash Discount - Discount for cash payments',
         'Dual Pricing - Show both cash and card prices',
       ],
+      image: {
+        src: 'https://placehold.co/600x400.png',
+        alt: 'Fee Elimination Solutions',
+        'data-ai-hint': 'zero fees'
+      }
     },
     {
       icon: <Clock className="h-8 w-8 text-primary" />,
       title: 'Same-Day Funding',
       description: 'With PurePatriotPayments, merchants never have to worry about cash flow delays. Our platform ensures that your funds are deposited into your account the very same day.',
       features: [],
+       image: {
+        src: 'https://placehold.co/600x400.png',
+        alt: 'Same-Day Funding',
+        'data-ai-hint': 'fast money'
+      }
     },
     {
       icon: <HardDrive className="h-8 w-8 text-primary" />,
       title: 'Free Hardware & Equipment',
       description: 'PurePatriotPayments provides all merchants with state-of-the-art payment hardware at zero cost.',
       features: [],
+       image: {
+        src: 'https://placehold.co/600x400.png',
+        alt: 'Free Hardware & Equipment',
+        'data-ai-hint': 'payment terminal'
+      }
     },
     {
       icon: <BookUser className="h-8 w-8 text-primary" />,
       title: 'Compliance & Legal Support',
       description: 'Our system is fully compliant with US regulations, so you can make the switch with confidence and peace of mind.',
       features: [],
+       image: {
+        src: 'https://placehold.co/600x400.png',
+        alt: 'Compliance & Legal Support',
+        'data-ai-hint': 'legal compliance'
+      }
     },
   ];
 
@@ -196,16 +216,27 @@ export default function ServicesPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         {services.map((service, index) => (
                              <Card key={service.title} className="flex flex-col shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 overflow-hidden">
-                                <CardHeader>
-                                    <div className="flex items-center gap-4">
-                                        <div className="bg-accent/10 p-3 rounded-full">
-                                            {service.icon}
-                                        </div>
-                                        <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
+                                <CardHeader className="p-0">
+                                    <div className="relative h-56 w-full">
+                                      <Image
+                                        src={service.image.src}
+                                        alt={service.image.alt}
+                                        layout="fill"
+                                        objectFit="cover"
+                                        data-ai-hint={service.image['data-ai-hint']}
+                                      />
                                     </div>
-                                    <CardDescription className="pt-2">{service.description}</CardDescription>
+                                    <div className="p-6">
+                                      <div className="flex items-center gap-4">
+                                          <div className="bg-accent/10 p-3 rounded-full">
+                                              {service.icon}
+                                          </div>
+                                          <CardTitle className="font-headline text-2xl text-primary">{service.title}</CardTitle>
+                                      </div>
+                                      <CardDescription className="pt-2">{service.description}</CardDescription>
+                                    </div>
                                 </CardHeader>
-                                <CardContent className="flex-grow flex flex-col justify-between">
+                                <CardContent className="flex-grow flex flex-col justify-between p-6 pt-0">
                                 <ul className="space-y-3 mb-6">
                                         {service.features.map((feature) => (
                                             <li key={feature} className="flex items-start gap-3 ml-4">
